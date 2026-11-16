@@ -1,9 +1,10 @@
 # Coding Agent 工具
 
-本分類收錄 88 篇研究筆記。
+本分類收錄 89 篇研究筆記。
 
 | 日期 | 筆記 | 摘要 |
 | --- | --- | --- |
+| 2026-11-16 | [Herdr](../herdr.md) | 給 coding agent 用的 tmux：Rust 單一執行檔的終端多工器，能判斷每個 pane 裡的 agent 是 working、blocked 還是 idle，並讓 agent 透過 CLI / socket API 互相派工，8 個月 51k stars |
 | 2026-11-12 | [Modern Web Guidance（GoogleChrome/modern-web-guidance）](../modern-web-guidance.md) | Chrome 團隊（加上 Edge、Firefox、MDN）出的 coding agent skill：agent 寫前端前先用本機 CLI 搜 209 篇現代 Web 指南，拿到 dialog、popover、anchor positioning 這類原生寫法和 Baseline 相容資料，避免它照訓練資料寫舊式 JS；官方 eval 說能把通過率從五成多拉到八、九成 |
 | 2026-10-30 | [ub-mode](../ub-mode.md) | Uncle Bob(Robert C. Martin)把 poteto-mode 的原則砍到只剩一份約 140 行的 SKILL.md:Make it Work → Make it Right → Practice 三段,每條原則壓成兩三句祈使句,並強制 TDD;最大差異是把『寫得好不好』交給自己寫的三個確定性工具把關(crapper 的 CRAP < 10、dryer 的重複度 < 0.8、mutator 的突變測試)。5 天 4.8k★,但 repo 沒有授權檔 |
 | 2026-10-28 | [poteto-mode(pstack)](../poteto-mode.md) | Lauren Tan(@poteto,React core、Cursor)的 pstack plugin 入口 skill:一句 /poteto-mode 把任務對到 23 份 playbook 之一、步驟原文抄成 todolist,主控只負責設計 / 審查 / 驗證,實作派給 subagent;配 24 條 principle skill、多模型對抗審查(只收跑得出失敗的 finding)、能實驗就不問人。Cursor 原生,Claude Code 有官方對照表,社群另有多個移植版 |

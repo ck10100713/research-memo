@@ -3,9 +3,9 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">266</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">267</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
-  <div class="stat"><div class="stat-num">2026-11-12</div><div class="stat-label">最近更新</div></div>
+  <div class="stat"><div class="stat-num">2026-11-16</div><div class="stat-label">最近更新</div></div>
 </div>
 
 ## 分類導覽
@@ -24,7 +24,7 @@
 
     ---
 
-    88 篇筆記
+    89 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/coding-agent-tools.md)
 
@@ -117,6 +117,14 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-console-network:{{ .lg .middle }} **Herdr**
+
+    ---
+
+    `2026-11-16` 給 coding agent 用的 tmux：Rust 單一執行檔的終端多工器，能判斷每個 pane 裡的 agent 是 working、blocked 還是 idle，並讓 agent 透過 CLI / socket API 互相派工，8 個月 51k stars
+
+    [:octicons-arrow-right-24: 閱讀筆記](herdr.md)
 
 -   :material-web:{{ .lg .middle }} **Modern Web Guidance（GoogleChrome/modern-web-guidance）**
 
@@ -245,14 +253,6 @@
     `2026-09-23` Outcome School 整理的 AI 工程師面試題庫，按 35 家公司分區(Anthropic、OpenAI、Cursor、Palantir…)，每家附面試流程；約 600 題、四成附答案，但答案全連回作者自家部落格，題目也沒標出處
 
     [:octicons-arrow-right-24: 閱讀筆記](ai-engineering-interview-questions-company-wise.md)
-
--   :material-magnify-scan:{{ .lg .middle }} **Open SEO Advisor（open-seo-advisor-skill）**
-
-    ---
-
-    `2026-09-23` 設計給 Claude Code 之類 AI coding agent 用的「全域行銷營運技能」，也能當 CLI 獨立跑。七大模式（SEO 顧問／工程師／資安／文章寫手／外掛開發／Meta 廣告／產圖）＋ 26 個 AI 角色的矩陣營運層，v0.4 起加了 SEO/AEO 引導式建站。設計原則是不綁定單一廠商、預設唯讀 dry-run、免金鑰可試玩。注意核心健檢有個 robots/sitemap 必定誤報的 bug 拖了兩個月，v0.4.6 才修。跟本站的反詐投資王同一位作者
-
-    [:octicons-arrow-right-24: 閱讀筆記](open-seo-advisor-skill.md)
 
 </div>
 
