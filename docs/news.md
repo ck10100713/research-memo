@@ -8,6 +8,7 @@
 
 | 日期 | 類型 | 文章 |
 | --- | --- | --- |
+| 2026-11-23 | 學習資源 | [OpenAI Cookbook](openai-cookbook.md) |
 | 2026-11-16 | Coding Agent 工具 | [Herdr](herdr.md) |
 | 2026-11-12 | Coding Agent 工具 | [Modern Web Guidance（GoogleChrome/modern-web-guidance）](modern-web-guidance.md) |
 | 2026-11-12 | Agent Skills | [socratic-tutor（Jane Street 蘇格拉底家教 Skill）](skill-socratic-tutor.md) |
@@ -282,6 +283,8 @@
 
 #### 11 月
 
+- `2026-11-23` [OpenAI Cookbook](openai-cookbook.md)  
+  OpenAI 官方 77K stars 的 API 食譜庫：325 篇條目有 204 篇已封存，真正值得看的是 2026 新增的 Agents API 應用與 11 家 sandbox 整合，加上一份 registry.yaml 驅動整個網站的出版流程
 - `2026-11-16` [Herdr](herdr.md)  
   給 coding agent 用的 tmux：Rust 單一執行檔的終端多工器，能判斷每個 pane 裡的 agent 是 working、blocked 還是 idle，並讓 agent 透過 CLI / socket API 互相派工，8 個月 51k stars
 - `2026-11-12` [Modern Web Guidance（GoogleChrome/modern-web-guidance）](modern-web-guidance.md)  
@@ -902,4 +905,4 @@
 
 ### 學習資源
 
-[AI On-Duty（AI 自動化工作流：困難部分）](ai-onduty.md)、[AI Agents (黃佳)](ai-agents.md)、[AI Agents for Beginners](ai-agents-for-beginners.md)、[《深入理解 AI Agent》(ai-agent-book)](ai-agent-book.md)、[《深入理解 AI Infra》(ai-infra-book)](ai-infra-book.md)、[awesome-agentic-ai-zh](awesome-agentic-ai-zh.md)、[ccc115a/se `_more/mybook` 三本書](ccc115a-se-mybook.md)、[Claude Code from Source — 逆向工程架構全書](claude-code-from-source.md)、[Anthropic Claude Cookbooks — 40.8K stars 的官方範例庫](claude-cookbooks.md)、[Claude Use Cases Gallery](claude-use-cases.md)、[DeepTutor](deep-tutor.md)、[Gemma 4 與 Local LLM](gemma-4-local-llm.md)、[GenAI Agents (NirDiamant)](genai-agents.md)、[Karpathy LLM Wiki](karpathy-llm-wiki.md)、[AI Engineering from Scratch](ai-engineering-from-scratch.md)、[AI Engineering Interview Questions Company Wise](ai-engineering-interview-questions-company-wise.md)、[Awesome Quant Interview](awesome-quant-interview.md)、[HowToLiveBetter(高性价比人生指南)](howtolivebetter.md)、[dotLLM](dotllm.md)、[Learn Claude Code](learn-claude-code.md)、[LLM Course](llm-course.md)、[MCP for Beginners](mcp-for-beginners.md)、[MiniMind](minimind.md)、[OpenAI: A Practical Guide to Building Agents](openai-practical-guide-building-agents.md)、[LY Corp — Google ADK 入門：打造 AI Agent 與多代理人系統](ly-corp-adk-agent.md)、[Reference 快速參考手冊](reference.md)、[reverse-SynthID](reverse-synthid.md)、[skillopt-qa](skillopt-qa.md)、[The System Design Primer](system-design-primer.md)、[Claude Code 最佳實踐完整研究報告（zeuikli）](zeuikli-claude-code-best-practices.md)
+[AI On-Duty（AI 自動化工作流：困難部分）](ai-onduty.md)、[AI Agents (黃佳)](ai-agents.md)、[AI Agents for Beginners](ai-agents-for-beginners.md)、[《深入理解 AI Agent》(ai-agent-book)](ai-agent-book.md)、[《深入理解 AI Infra》(ai-infra-book)](ai-infra-book.md)、[awesome-agentic-ai-zh](awesome-agentic-ai-zh.md)、[ccc115a/se `_more/mybook` 三本書](ccc115a-se-mybook.md)、[Claude Code from Source — 逆向工程架構全書](claude-code-from-source.md)、[Anthropic Claude Cookbooks — 40.8K stars 的官方範例庫](claude-cookbooks.md)、[Claude Use Cases Gallery](claude-use-cases.md)、[DeepTutor](deep-tutor.md)、[Gemma 4 與 Local LLM](gemma-4-local-llm.md)、[GenAI Agents (NirDiamant)](genai-agents.md)、[Karpathy LLM Wiki](karpathy-llm-wiki.md)、[AI Engineering from Scratch](ai-engineering-from-scratch.md)、[AI Engineering Interview Questions Company Wise](ai-engineering-interview-questions-company-wise.md)、[Awesome Quant Interview](awesome-quant-interview.md)、[HowToLiveBetter(高性价比人生指南)](howtolivebetter.md)、[dotLLM](dotllm.md)、[Learn Claude Code](learn-claude-code.md)、[LLM Course](llm-course.md)、[MCP for Beginners](mcp-for-beginners.md)、[MiniMind](minimind.md)、[OpenAI: A Practical Guide to Building Agents](openai-practical-guide-building-agents.md)、[OpenAI Cookbook](openai-cookbook.md)、[LY Corp — Google ADK 入門：打造 AI Agent 與多代理人系統](ly-corp-adk-agent.md)、[Reference 快速參考手冊](reference.md)、[reverse-SynthID](reverse-synthid.md)、[skillopt-qa](skillopt-qa.md)、[The System Design Primer](system-design-primer.md)、[Claude Code 最佳實踐完整研究報告（zeuikli）](zeuikli-claude-code-best-practices.md)

@@ -366,6 +366,7 @@ nav:
       - MCP for Beginners: mcp-for-beginners.md
       - MiniMind（3 塊錢從 0 訓練 LLM）: minimind.md
       - OpenAI Agent 建構指南: openai-practical-guide-building-agents.md
+      - OpenAI Cookbook: openai-cookbook.md
       - LY Corp ADK Agent 入門: ly-corp-adk-agent.md
       - Reference 快速參考: reference.md
       - Reverse-SynthID: reverse-synthid.md

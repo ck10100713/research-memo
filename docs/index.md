@@ -3,9 +3,9 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">267</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">268</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
-  <div class="stat"><div class="stat-num">2026-11-16</div><div class="stat-label">最近更新</div></div>
+  <div class="stat"><div class="stat-num">2026-11-23</div><div class="stat-label">最近更新</div></div>
 </div>
 
 ## 分類導覽
@@ -104,7 +104,7 @@
 
     ---
 
-    30 篇筆記
+    31 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/learning.md)
 
@@ -117,6 +117,14 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-notebook-outline:{{ .lg .middle }} **OpenAI Cookbook**
+
+    ---
+
+    `2026-11-23` OpenAI 官方 77K stars 的 API 食譜庫：325 篇條目有 204 篇已封存，真正值得看的是 2026 新增的 Agents API 應用與 11 家 sandbox 整合，加上一份 registry.yaml 驅動整個網站的出版流程
+
+    [:octicons-arrow-right-24: 閱讀筆記](openai-cookbook.md)
 
 -   :material-console-network:{{ .lg .middle }} **Herdr**
 
@@ -245,14 +253,6 @@
     `2026-10-15` 前私募 QR 寫的簡中 Quant Research 面試筆記：55 題八股文全附答案，加上項目復盤 8 問、策略方向論文清單和工具書單；內容紮實，但有幾處文獻張冠李戴、一個資訊洩漏例子寫錯
 
     [:octicons-arrow-right-24: 閱讀筆記](awesome-quant-interview.md)
-
--   :material-account-tie-voice:{{ .lg .middle }} **AI Engineering Interview Questions Company Wise**
-
-    ---
-
-    `2026-09-23` Outcome School 整理的 AI 工程師面試題庫，按 35 家公司分區(Anthropic、OpenAI、Cursor、Palantir…)，每家附面試流程；約 600 題、四成附答案，但答案全連回作者自家部落格，題目也沒標出處
-
-    [:octicons-arrow-right-24: 閱讀筆記](ai-engineering-interview-questions-company-wise.md)
 
 </div>
 
