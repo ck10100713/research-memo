@@ -8,6 +8,7 @@
 
 | 日期 | 類型 | 文章 |
 | --- | --- | --- |
+| 2026-11-27 | AI 應用 | [幻訊 PhantomCheck](phantomcheck.md) |
 | 2026-11-27 | AI 應用 | [LINE AI 回覆（LineAiReply）](line-ai-reply.md) |
 | 2026-11-23 | 學習資源 | [OpenAI Cookbook](openai-cookbook.md) |
 | 2026-11-16 | Coding Agent 工具 | [Herdr](herdr.md) |
@@ -284,6 +285,8 @@
 
 #### 11 月
 
+- `2026-11-27` [幻訊 PhantomCheck](phantomcheck.md)  
+  Android 防詐訊息管家：攔所有 App 的通知預覽（不觸發已讀）→ 情報預查 + 多 Provider AI 判詐騙，附 Windows 桌面端區網同步
 - `2026-11-27` [LINE AI 回覆（LineAiReply）](line-ai-reply.md)  
   免 root 的 Android App：攔 LINE 通知 → 丟給 Gemini/OpenAI 擬回覆 → 用通知的 RemoteInput 直接代回，不用開 LINE
 - `2026-11-23` [OpenAI Cookbook](openai-cookbook.md)  
@@ -884,7 +887,7 @@
 
 ### AI 應用
 
-[AI 虛擬人 Widget（ai-avatar-bot）](ai-avatar-bot.md)、[ai-job-search](ai-job-search.md)、[AI Real Estate Assistant](ai-real-estate-assistant.md)、[abogen](abogen.md)、[AppFlowy — 開源 AI 協作工作區](appflowy.md)、[Cabinet — AI-First 知識庫與新創作業系統](cabinet.md)、[Career-Ops](career-ops.md)、[Deep-Live-Cam](deep-live-cam.md)、[FlyAI Skill](flyai-skill.md)、[ITA Matrix 機票搜尋引擎](ita-matrix.md)、[Koharu](koharu.md)、[lecture-to-notes](lecture-to-notes.md)、[LINE AI 回覆（LineAiReply）](line-ai-reply.md)、[LINE Chatbot Boilerplate](line-chatbot-boilerplate.md)、[LINE Bot Multimodal RAG (kkdai)](linebot-multimodal-rag.md)、[MemPalace](mempalace.md)、[MUSE Evidence Review Core](muse-evidence-review-core.md)、[n8n-workflows](n8n-workflows.md)、[notebooklm-py](notebooklm-py.md)、[OpenHuman](openhuman.md)、[OpenClam](openclam.md)、[OpenDataLoader PDF](opendataloader-pdf.md)、[pdf-inspector](pdf-inspector.md)、[Ramp AI Agents — $32B 公司如何讓 AI Agent 主導一切](ramp-ai-agents.md)、[Trend Monitor](trend-monitor.md)、[VoiceStudio](voicestudio.md)、[tw-house-ops](tw-house-ops.md)、[Wan2GP(WanGP)](wan2gp.md)
+[AI 虛擬人 Widget（ai-avatar-bot）](ai-avatar-bot.md)、[ai-job-search](ai-job-search.md)、[AI Real Estate Assistant](ai-real-estate-assistant.md)、[abogen](abogen.md)、[AppFlowy — 開源 AI 協作工作區](appflowy.md)、[Cabinet — AI-First 知識庫與新創作業系統](cabinet.md)、[Career-Ops](career-ops.md)、[Deep-Live-Cam](deep-live-cam.md)、[FlyAI Skill](flyai-skill.md)、[ITA Matrix 機票搜尋引擎](ita-matrix.md)、[Koharu](koharu.md)、[lecture-to-notes](lecture-to-notes.md)、[LINE AI 回覆（LineAiReply）](line-ai-reply.md)、[幻訊 PhantomCheck](phantomcheck.md)、[LINE Chatbot Boilerplate](line-chatbot-boilerplate.md)、[LINE Bot Multimodal RAG (kkdai)](linebot-multimodal-rag.md)、[MemPalace](mempalace.md)、[MUSE Evidence Review Core](muse-evidence-review-core.md)、[n8n-workflows](n8n-workflows.md)、[notebooklm-py](notebooklm-py.md)、[OpenHuman](openhuman.md)、[OpenClam](openclam.md)、[OpenDataLoader PDF](opendataloader-pdf.md)、[pdf-inspector](pdf-inspector.md)、[Ramp AI Agents — $32B 公司如何讓 AI Agent 主導一切](ramp-ai-agents.md)、[Trend Monitor](trend-monitor.md)、[VoiceStudio](voicestudio.md)、[tw-house-ops](tw-house-ops.md)、[Wan2GP(WanGP)](wan2gp.md)
 
 ### OSINT / 情報工具
 
