@@ -8,6 +8,7 @@
 
 | 日期 | 類型 | 文章 |
 | --- | --- | --- |
+| 2026-11-27 | 資源彙整 / Awesome List | [投行免費研究報告來源](bank-research-free-sources.md) |
 | 2026-11-27 | AI 應用 | [幻訊 PhantomCheck](phantomcheck.md) |
 | 2026-11-27 | AI 應用 | [LINE AI 回覆（LineAiReply）](line-ai-reply.md) |
 | 2026-11-23 | 學習資源 | [OpenAI Cookbook](openai-cookbook.md) |
@@ -285,6 +286,8 @@
 
 #### 11 月
 
+- `2026-11-27` [投行免費研究報告來源](bank-research-free-sources.md)  
+  16 家投行 / 研究機構的公開研究頁實測：免費的是展望、專題、podcast，個股與完整賣方報告全部要客戶登入；附每家值得追的系列與一家自薦的 Substack
 - `2026-11-27` [幻訊 PhantomCheck](phantomcheck.md)  
   Android 防詐訊息管家：攔所有 App 的通知預覽（不觸發已讀）→ 情報預查 + 多 Provider AI 判詐騙，附 Windows 桌面端區網同步
 - `2026-11-27` [LINE AI 回覆（LineAiReply）](line-ai-reply.md)  
@@ -907,7 +910,7 @@
 
 ### 資源彙整 / Awesome List
 
-[Agent Use Cases(agentusecases.ai)](agentusecases.md)、[Agent Use Cases 全目錄（1872 筆）](agentusecases-catalog.md)、[awesome-data](awesome-data.md)、[Awesome Free Apps](awesome-free-apps.md)、[Awesome OpenClaw Skills](awesome-openclaw-skills.md)
+[Agent Use Cases(agentusecases.ai)](agentusecases.md)、[Agent Use Cases 全目錄（1872 筆）](agentusecases-catalog.md)、[投行免費研究報告來源](bank-research-free-sources.md)、[awesome-data](awesome-data.md)、[Awesome Free Apps](awesome-free-apps.md)、[Awesome OpenClaw Skills](awesome-openclaw-skills.md)
 
 ### 學習資源
 

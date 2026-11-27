@@ -3,7 +3,7 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">270</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">271</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
   <div class="stat"><div class="stat-num">2026-11-27</div><div class="stat-label">最近更新</div></div>
 </div>
@@ -96,7 +96,7 @@
 
     ---
 
-    5 篇筆記
+    6 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/awesome-lists.md)
 
@@ -117,6 +117,14 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-bank-outline:{{ .lg .middle }} **投行免費研究報告來源**
+
+    ---
+
+    `2026-11-27` 16 家投行 / 研究機構的公開研究頁實測：免費的是展望、專題、podcast，個股與完整賣方報告全部要客戶登入；附每家值得追的系列與一家自薦的 Substack
+
+    [:octicons-arrow-right-24: 閱讀筆記](bank-research-free-sources.md)
 
 -   :material-shield-search:{{ .lg .middle }} **幻訊 PhantomCheck**
 
@@ -245,14 +253,6 @@
     `2026-10-27` 簡中《高性价比人生指南》:34 節 767 條人生建議(健康、急救、省錢、法律紅線、勞保醫保、婚育、創業合規),每條寫明成本、收益、證據等級 A/B/C 和原始文獻;純 Markdown 當資料庫,靜態檢索頁 + CI 檢查寫作規範,附一個讓 Claude Code 照書回答的 skill。兩個月 7 萬星,法規部分只適用中國大陸
 
     [:octicons-arrow-right-24: 閱讀筆記](howtolivebetter.md)
-
--   :material-palette:{{ .lg .middle }} **storytold(ArtCraft)**
-
-    ---
-
-    `2026-10-23` ArtCraft 團隊(前身是 FakeYou / vo.codes 語音生成)的 GitHub org:主力產品 ArtCraft 是「給藝術家的 IDE」,在 2D/3D 場景裡組好構圖再丟給 62 個圖像/影片/3D 模型生成;2026-09-30 起又用 AI agent 大量產出一整套純 Rust 的 clean-room 辦公/創作軟體(PhotoCraft 對標 Photoshop、WordCraft 對標 Word 等 13 個 app),PhotoCraft 三週 7.1 萬星、66 萬行 Rust、每個動作都能透過 CLI / JSON / MCP 讓 agent 操作
-
-    [:octicons-arrow-right-24: 閱讀筆記](storytold.md)
 
 </div>
 

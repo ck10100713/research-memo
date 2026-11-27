@@ -1,9 +1,10 @@
 # 資源彙整 / Awesome List
 
-本分類收錄 5 篇研究筆記。
+本分類收錄 6 篇研究筆記。
 
 | 日期 | 筆記 | 摘要 |
 | --- | --- | --- |
+| 2026-11-27 | [投行免費研究報告來源](../bank-research-free-sources.md) | 16 家投行 / 研究機構的公開研究頁實測：免費的是展望、專題、podcast，個股與完整賣方報告全部要客戶登入；附每家值得追的系列與一家自薦的 Substack |
 | 2026-11-05 | [Agent Use Cases(agentusecases.ai)](../agentusecases.md) | Alex Finn 經營的 AI agent 實際用例目錄,每天從網路、X、Reddit、HN 掃描,目前收錄 1,872 筆。每筆都寫了做了什麼、結果如何(包含失敗)、要注意什麼,並附一段可以直接複製的 prompt。依 28 個 agent、11 個主題、數十個具體工作分類,Claude Code 以 256 筆居冠。適合找 agent 能做什麼的靈感,但很多筆來源只有一則貼文,沒有驗證 |
 | 2026-11-05 | [Agent Use Cases 全目錄（1872 筆）](../agentusecases-catalog.md) | agentusecases.ai 收錄的 1872 筆 AI agent 實際用例,翻成中文、依 11 個主題分類,每筆一句話說明做了什麼,點標題連回原頁看結果和 prompt |
 | 2026-09-15 | [awesome-data](../awesome-data.md) | AKShare 作者維護的金融資料源清單——把中國與國際的開源資料工具、官方 SDK、公開資料源與商業資料庫分四類列出。697★ 但 2025-03 後就沒更新，內容偏中國市場。價值在於它是 AKShare 生態的「資料源地圖」，不在於清單本身的完整度 |
