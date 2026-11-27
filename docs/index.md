@@ -3,9 +3,9 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">268</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">269</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
-  <div class="stat"><div class="stat-num">2026-11-23</div><div class="stat-label">最近更新</div></div>
+  <div class="stat"><div class="stat-num">2026-11-27</div><div class="stat-label">最近更新</div></div>
 </div>
 
 ## 分類導覽
@@ -56,7 +56,7 @@
 
     ---
 
-    27 篇筆記
+    28 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/ai-apps.md)
 
@@ -117,6 +117,14 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-message-reply-text-outline:{{ .lg .middle }} **LINE AI 回覆（LineAiReply）**
+
+    ---
+
+    `2026-11-27` 免 root 的 Android App：攔 LINE 通知 → 丟給 Gemini/OpenAI 擬回覆 → 用通知的 RemoteInput 直接代回，不用開 LINE
+
+    [:octicons-arrow-right-24: 閱讀筆記](line-ai-reply.md)
 
 -   :material-notebook-outline:{{ .lg .middle }} **OpenAI Cookbook**
 
@@ -245,14 +253,6 @@
     `2026-10-22` DeepBeepMeep 一人主導的「GPU 窮人」本機生成超級 app:從 Wan2.1 fork 起家,現在一個 Gradio 介面塞進 Wan 2.1/2.2、LTX-2.x、Hunyuan Video、MiniMax H3、Flux、Qwen Image、TTS、音樂、3D 等 277 個模型定義;靠自家 mmgp 做分塊 offload、量化與 VRAM 配置,部分模型 6 GB VRAM 就能跑。內建 Python API + MCP server + 官方 agent skill,Claude Code / Codex 可以直接當遙控器。授權從 Apache-2.0 一路改成自訂的 WanGP Community License 2.0
 
     [:octicons-arrow-right-24: 閱讀筆記](wan2gp.md)
-
--   :material-chart-bell-curve:{{ .lg .middle }} **Awesome Quant Interview**
-
-    ---
-
-    `2026-10-15` 前私募 QR 寫的簡中 Quant Research 面試筆記：55 題八股文全附答案，加上項目復盤 8 問、策略方向論文清單和工具書單；內容紮實，但有幾處文獻張冠李戴、一個資訊洩漏例子寫錯
-
-    [:octicons-arrow-right-24: 閱讀筆記](awesome-quant-interview.md)
 
 </div>
 

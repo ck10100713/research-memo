@@ -286,6 +286,7 @@ nav:
       - ITA Matrix: ita-matrix.md
       - Koharu（Rust 漫畫翻譯器 + Codex agent）: koharu.md
       - lecture-to-notes（演講影片轉筆記）: lecture-to-notes.md
+      - LINE AI 回覆（個人帳號通知代回）: line-ai-reply.md
       - LINE Chatbot Boilerplate: line-chatbot-boilerplate.md
       - LINE Bot Multimodal RAG (kkdai): linebot-multimodal-rag.md
       - MemPalace: mempalace.md
