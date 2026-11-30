@@ -21,6 +21,36 @@ tags:
 | 本機留存 | `~/Documents/myproject/PhantomCheck` |
 
 > Repo 統計：⭐ 39、Kotlin、自訂授權。2026-11-15 建立，到 v5.1.0（versionCode 59），全庫約 11.7 萬行，含 Android App、Windows 桌面端（Compose Multiplatform）、共用協定模組。commit 是大批次 PR（「v5.0.0 巨批實作 #509–#520」），也是 AI 協作產物。
+>
+> 2026-11-30 補：三天內從 v5.1.0 跑到 v5.6.4（versionCode 70、Desktop 0.12.1），⭐ 43。中間發了 v6.0.0 又整批回退，見下方〈版本動態〉。
+
+## 版本動態（11/27 → 11/30）
+
+| 版本 | 重點 |
+|------|------|
+| 5.2～5.4 | R1–R17 重構輪、E2E/UI 自動化測試（CI 跑 headless Android emulator）、手機首啟引導、桌面側欄與全域搜尋 |
+| 5.5 | 主動情報自癒 + **fail-open**：AI 審查回傳壞掉的 JSON 時視為「通過」並記錯誤，只有明確 `{"relevant": false}` 才擋；桌面聊天狀態收斂成單一 `StateFlow`，手機事件推播、零輪詢 |
+| 5.6.0～5.6.1 | AI 對話 SSE 串流、訊息引用到 AI 對話、懸浮球回覆、聯絡人關係視圖、詐騙趨勢儀表板 |
+| 6.0.0 | 排程發送、更新通道、整套 UI 改版，Room schema 25 → 28 |
+| 5.6.2 | **整批 revert 6.0.0**（`git revert --no-commit` 四個 commit，驗收標準是 `git diff <5.6.1 樹> HEAD` 為空） |
+| 5.6.3～5.6.4 | 修「裝過 6.0.0 的人降回 5.x 每次開就閃退」 |
+
+### v6.0.0 回退的教訓：Room 不能降版
+
+code 好退，**資料庫 schema 退不回去**。裝過 6.0.0 的手機 DB 已經是 `user_version = 28`，5.x 的 Room 只認 25，開 DB 直接丟 `A migration from 28 to 25 was required but not found`。
+
+作者的修法（`data/DbDowngradeHelper.kt`）：
+
+1. 在 `Application.onCreate`、Room 建立**之前**，用原生 `SQLiteDatabase` 開同一個 DB 檔。
+2. `user_version` 在 26～28 就跑降級腳本（單一 transaction、冪等）：刪掉 v6 新表 `scheduled_sends`、拿掉 `task_template` 的 5 個 v6 欄位（優先 `ALTER TABLE DROP COLUMN`，不支援就照 5.x DDL 重建表）、設回 `user_version = 25`。
+3. `DROP TABLE room_master_table`：只刪 identity 那列沒用，Room 2.8 只要這張表存在就會比對 hash，要整張丟掉才會重寫。
+4. 全程 try/catch，失敗只記 log；**沒用** `fallbackToDestructiveMigrationOnDowngrade()`，使用者訊息、記事不會被清掉。
+
+還有一個小插曲：第一版 helper 只涵蓋到 27，但實際發出去的 6.0.0 是 28（#641 又加了兩欄），所以 5.6.3 修了還是閃退，5.6.4 才補齊。**寫降級腳本要對「實際發佈的 tag」核 schema，別對 issue 規格核。**
+
+### 開發流程觀察
+
+PR 描述寫明實作 agent 是 OpenCode / Antigravity，review 的是作者（"Vibe review"）。每個 PR 都附「禁止事項確認」（不 force push、不自行 merge、不碰版號）跟自檢清單，版號 bump 固定留給獨立的「發佈同步輪」PR。這套 agent 協作規範本身也值得參考。
 
 ## 專案概述
 
@@ -131,6 +161,7 @@ Windows 桌面端不自己抓訊息。電腦開 `wss://<lan-ip>:49515/link`，�
 2. **難點是把「通知」還原成「訊息」。** 疊加式通知抽尾巴、re-post 判斷、斷線重播用 hash 查 DB、自己回覆的 echo，這幾個處理比 AI 那段更值得抄。LINE AI 回覆只處理了 LINE 一家的雙通知，這裡是泛用版。
 3. **保活才是 Android 背景 App 的真正戰場。** Shizuku 在這裡的角色是「防止通知權限被 ROM 撤掉」，這個用法在其他 listener 類 App 也通用。
 4. **先跑零 token 規則再叫 AI。** 情報庫命中就直接警示、不吃額度，AI 只當語義補充且分數封頂，降低誤判又省錢。
+5. **大改版要先想好怎麼退。** v6.0.0 回退證明 code revert 很簡單，難的是已經升級的本機 DB。上線 schema migration 前先備好 downgrade 路徑。
 
 ### 與其他專案的關聯
 
