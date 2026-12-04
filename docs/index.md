@@ -3,9 +3,9 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">271</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">272</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
-  <div class="stat"><div class="stat-num">2026-11-27</div><div class="stat-label">最近更新</div></div>
+  <div class="stat"><div class="stat-num">2026-12-04</div><div class="stat-label">最近更新</div></div>
 </div>
 
 ## 分類導覽
@@ -48,7 +48,7 @@
 
     ---
 
-    7 篇筆記
+    8 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/ai-creative.md)
 
@@ -117,6 +117,14 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-filmstrip:{{ .lg .middle }} **Editkin**
+
+    ---
+
+    `2026-12-04` 本機優先的 AI 影片剪輯器：EditGraph 單一真相 + 結構化指令，讓 Claude Code / Codex 透過 MCP 剪片；GPL 原始碼凍結在 0.15，0.16 起改免費閉源
+
+    [:octicons-arrow-right-24: 閱讀筆記](editkin.md)
 
 -   :material-bank-outline:{{ .lg .middle }} **投行免費研究報告來源**
 
@@ -245,14 +253,6 @@
     `2026-10-28` Lauren Tan(@poteto,React core、Cursor)的 pstack plugin 入口 skill:一句 /poteto-mode 把任務對到 23 份 playbook 之一、步驟原文抄成 todolist,主控只負責設計 / 審查 / 驗證,實作派給 subagent;配 24 條 principle skill、多模型對抗審查(只收跑得出失敗的 finding)、能實驗就不問人。Cursor 原生,Claude Code 有官方對照表,社群另有多個移植版
 
     [:octicons-arrow-right-24: 閱讀筆記](poteto-mode.md)
-
--   :material-scale-balance:{{ .lg .middle }} **HowToLiveBetter(高性价比人生指南)**
-
-    ---
-
-    `2026-10-27` 簡中《高性价比人生指南》:34 節 767 條人生建議(健康、急救、省錢、法律紅線、勞保醫保、婚育、創業合規),每條寫明成本、收益、證據等級 A/B/C 和原始文獻;純 Markdown 當資料庫,靜態檢索頁 + CI 檢查寫作規範,附一個讓 Claude Code 照書回答的 skill。兩個月 7 萬星,法規部分只適用中國大陸
-
-    [:octicons-arrow-right-24: 閱讀筆記](howtolivebetter.md)
 
 </div>
 

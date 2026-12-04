@@ -11,6 +11,10 @@ tags:
 
 # video-autopilot-kit 研究筆記
 
+!!! warning "已退休（2026-11-19）"
+    VA 已停止更新，功能收進 [Editkin](editkin.md)。
+
+
 ## 資料來源
 
 | 項目 | 連結 |

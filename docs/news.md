@@ -8,6 +8,7 @@
 
 | 日期 | 類型 | 文章 |
 | --- | --- | --- |
+| 2026-12-04 | AI 創作資源 | [Editkin](editkin.md) |
 | 2026-11-27 | 資源彙整 / Awesome List | [投行免費研究報告來源](bank-research-free-sources.md) |
 | 2026-11-27 | AI 應用 | [幻訊 PhantomCheck](phantomcheck.md) |
 | 2026-11-27 | AI 應用 | [LINE AI 回覆（LineAiReply）](line-ai-reply.md) |
@@ -283,6 +284,11 @@
 ## 按年份 / 月份
 
 ### 2026 年
+
+#### 12 月
+
+- `2026-12-04` [Editkin](editkin.md)  
+  本機優先的 AI 影片剪輯器：EditGraph 單一真相 + 結構化指令，讓 Claude Code / Codex 透過 MCP 剪片；GPL 原始碼凍結在 0.15，0.16 起改免費閉源
 
 #### 11 月
 
@@ -886,7 +892,7 @@
 
 ### AI 創作資源
 
-[AI 圖像生成 Prompt Gallery 生態](ai-image-prompt-galleries.md)、[Awesome Design Systems](awesome-design-systems.md)、[napali](napali.md)、[Open Design](open-design.md)、[storytold(ArtCraft)](storytold.md)、[Uniform Map AI Prompts Database](uniform-map-prompts.md)、[video-autopilot-kit](video-autopilot-kit.md)
+[AI 圖像生成 Prompt Gallery 生態](ai-image-prompt-galleries.md)、[Awesome Design Systems](awesome-design-systems.md)、[Editkin](editkin.md)、[napali](napali.md)、[Open Design](open-design.md)、[storytold(ArtCraft)](storytold.md)、[Uniform Map AI Prompts Database](uniform-map-prompts.md)、[video-autopilot-kit](video-autopilot-kit.md)
 
 ### AI 應用
 
