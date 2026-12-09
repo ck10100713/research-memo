@@ -1,9 +1,10 @@
 # AI 應用
 
-本分類收錄 29 篇研究筆記。
+本分類收錄 30 篇研究筆記。
 
 | 日期 | 筆記 | 摘要 |
 | --- | --- | --- |
+| 2026-12-09 | [靠幫企業導入 AI 年收 450 萬美元（Mixergy 訪談）](../mixergy-ai-implementation-4-5m.md) | Mixergy 訪談 GenAIPI 創辦人 Jon Cheney：用「兼職 AI 長」月費 1.5~2 萬美元包企業導入 AI，自稱一年多做到 450 萬美元 ARR；營收全是本人口述、沒有第三方佐證 |
 | 2026-11-27 | [LINE AI 回覆（LineAiReply）](../line-ai-reply.md) | 免 root 的 Android App：攔 LINE 通知 → 丟給 Gemini/OpenAI 擬回覆 → 用通知的 RemoteInput 直接代回，不用開 LINE |
 | 2026-11-27 | [幻訊 PhantomCheck](../phantomcheck.md) | Android 防詐訊息管家：攔所有 App 的通知預覽（不觸發已讀）→ 情報預查 + 多 Provider AI 判詐騙，附 Windows 桌面端區網同步 |
 | 2026-11-05 | [MUSE Evidence Review Core](../muse-evidence-review-core.md) | 黑客松作品：拿 Meta muse-wonder-1.0 逐句審稿，每句判 SUPPORTED / CONTRADICTED / NOT_ESTABLISHED / NEEDS_HUMAN_REVIEW，引文在本機逐字對回原文；改稿後舊審查自動變 STALE。純 Python 標準函式庫，對 API 金鑰、送出同意、網路出口的防護做得很重 |

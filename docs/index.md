@@ -3,7 +3,7 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">279</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">280</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
   <div class="stat"><div class="stat-num">2026-12-09</div><div class="stat-label">最近更新</div></div>
 </div>
@@ -56,7 +56,7 @@
 
     ---
 
-    29 篇筆記
+    30 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/ai-apps.md)
 
@@ -141,6 +141,14 @@
     `2026-12-09` 社群流傳的「3D 真實地圖 → Blender FPV 穿越機 → Colab L4 算圖 → AI 實拍化」一鍵提示詞查證：Blender 參數都合法、Gemini Omni 真的存在，但 pip 的 colab-cli 是裝錯套件（官方是 google-colab-cli）、Veo 不能吃外部影片做 v2v、Blender 4.2 已 EOL、OSM 給的只是建物輪廓加少量高度
 
     [:octicons-arrow-right-24: 閱讀筆記](osm-blender-fpv-prompt.md)
+
+-   :material-account-tie-outline:{{ .lg .middle }} **靠幫企業導入 AI 年收 450 萬美元（Mixergy 訪談）**
+
+    ---
+
+    `2026-12-09` Mixergy 訪談 GenAIPI 創辦人 Jon Cheney：用「兼職 AI 長」月費 1.5~2 萬美元包企業導入 AI，自稱一年多做到 450 萬美元 ARR；營收全是本人口述、沒有第三方佐證
+
+    [:octicons-arrow-right-24: 閱讀筆記](mixergy-ai-implementation-4-5m.md)
 
 -   :material-language-python:{{ .lg .middle }} **J.P. Morgan Python Training**
 
@@ -245,14 +253,6 @@
     `2026-11-10` 繁中策展影片課，主題是排程與 CI/CD：GitHub Actions、Cloudflare Cron Triggers、把 Claude Code 放進 CI。13 章 49 單元 201 支影片，每個單元對照 2026 官方文件標時效（49 單元查 29 個，17 個已飄移），repo 本身用週排程驗連結、死了自動開 issue
 
     [:octicons-arrow-right-24: 閱讀筆記](ai-onduty.md)
-
--   :material-file-check-outline:{{ .lg .middle }} **MUSE Evidence Review Core**
-
-    ---
-
-    `2026-11-05` 黑客松作品：拿 Meta muse-wonder-1.0 逐句審稿，每句判 SUPPORTED / CONTRADICTED / NOT_ESTABLISHED / NEEDS_HUMAN_REVIEW，引文在本機逐字對回原文；改稿後舊審查自動變 STALE。純 Python 標準函式庫，對 API 金鑰、送出同意、網路出口的防護做得很重
-
-    [:octicons-arrow-right-24: 閱讀筆記](muse-evidence-review-core.md)
 
 </div>
 
