@@ -8,6 +8,7 @@
 
 | 日期 | 類型 | 文章 |
 | --- | --- | --- |
+| 2026-12-09 | 資源彙整 / Awesome List | [遠距工作 / 接案平台整理](remote-work-platforms.md) |
 | 2026-12-04 | AI 創作資源 | [Editkin](editkin.md) |
 | 2026-11-27 | 資源彙整 / Awesome List | [投行免費研究報告來源](bank-research-free-sources.md) |
 | 2026-11-27 | AI 應用 | [幻訊 PhantomCheck](phantomcheck.md) |
@@ -287,6 +288,8 @@
 
 #### 12 月
 
+- `2026-12-09` [遠距工作 / 接案平台整理](remote-work-platforms.md)  
+  社群流傳的 13 個遠距 / 接案 / AI 外包平台查證：求職者全部免費，抽成從 0%（Toptal、Braintrust）到 20%（Fiverr）；DataAnnotation 只收英語系六國，台灣人基本上進不去
 - `2026-12-04` [Editkin](editkin.md)  
   本機優先的 AI 影片剪輯器：EditGraph 單一真相 + 結構化指令，讓 Claude Code / Codex 透過 MCP 剪片；GPL 原始碼凍結在 0.15，0.16 起改免費閉源
 
@@ -916,7 +919,7 @@
 
 ### 資源彙整 / Awesome List
 
-[Agent Use Cases(agentusecases.ai)](agentusecases.md)、[Agent Use Cases 全目錄（1872 筆）](agentusecases-catalog.md)、[投行免費研究報告來源](bank-research-free-sources.md)、[awesome-data](awesome-data.md)、[Awesome Free Apps](awesome-free-apps.md)、[Awesome OpenClaw Skills](awesome-openclaw-skills.md)
+[Agent Use Cases(agentusecases.ai)](agentusecases.md)、[Agent Use Cases 全目錄（1872 筆）](agentusecases-catalog.md)、[投行免費研究報告來源](bank-research-free-sources.md)、[遠距工作 / 接案平台整理](remote-work-platforms.md)、[awesome-data](awesome-data.md)、[Awesome Free Apps](awesome-free-apps.md)、[Awesome OpenClaw Skills](awesome-openclaw-skills.md)
 
 ### 學習資源
 

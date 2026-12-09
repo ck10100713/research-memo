@@ -3,9 +3,9 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">272</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">273</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
-  <div class="stat"><div class="stat-num">2026-12-04</div><div class="stat-label">最近更新</div></div>
+  <div class="stat"><div class="stat-num">2026-12-09</div><div class="stat-label">最近更新</div></div>
 </div>
 
 ## 分類導覽
@@ -96,7 +96,7 @@
 
     ---
 
-    6 篇筆記
+    7 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/awesome-lists.md)
 
@@ -117,6 +117,14 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-briefcase-search-outline:{{ .lg .middle }} **遠距工作 / 接案平台整理**
+
+    ---
+
+    `2026-12-09` 社群流傳的 13 個遠距 / 接案 / AI 外包平台查證：求職者全部免費，抽成從 0%（Toptal、Braintrust）到 20%（Fiverr）；DataAnnotation 只收英語系六國，台灣人基本上進不去
+
+    [:octicons-arrow-right-24: 閱讀筆記](remote-work-platforms.md)
 
 -   :material-filmstrip:{{ .lg .middle }} **Editkin**
 
@@ -245,14 +253,6 @@
     `2026-10-28` nkaz001 的高頻交易 / 造市回測框架:用逐筆 L2/L3 訂單簿重建市場,模擬掛單在佇列中的位置、行情與下單兩種延遲,讓回測結果盡量對得上實盤;Rust 核心 + Python(Numba njit)介面,同一份 Rust 策略能直接接 Binance Futures / Bybit 實盤。5k★、MIT,但 master 自 2025-12 後沒有新 commit
 
     [:octicons-arrow-right-24: 閱讀筆記](hftbacktest.md)
-
--   :material-crown-outline:{{ .lg .middle }} **poteto-mode(pstack)**
-
-    ---
-
-    `2026-10-28` Lauren Tan(@poteto,React core、Cursor)的 pstack plugin 入口 skill:一句 /poteto-mode 把任務對到 23 份 playbook 之一、步驟原文抄成 todolist,主控只負責設計 / 審查 / 驗證,實作派給 subagent;配 24 條 principle skill、多模型對抗審查(只收跑得出失敗的 finding)、能實驗就不問人。Cursor 原生,Claude Code 有官方對照表,社群另有多個移植版
-
-    [:octicons-arrow-right-24: 閱讀筆記](poteto-mode.md)
 
 </div>
 
