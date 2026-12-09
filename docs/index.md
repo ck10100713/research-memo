@@ -3,7 +3,7 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">273</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">274</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
   <div class="stat"><div class="stat-num">2026-12-09</div><div class="stat-label">最近更新</div></div>
 </div>
@@ -32,7 +32,7 @@
 
     ---
 
-    49 篇筆記
+    50 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/quant-trading.md)
 
@@ -117,6 +117,14 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-chart-line:{{ .lg .middle }} **Retis Terminal 公開測試版（資安審查）**
+
+    ---
+
+    `2026-12-09` 新加坡 Retis AI 的本機投研終端（配對交易、回測、模擬交易、MCP 給 AI 操作）資安審查：原始碼沒找到惡意指令，會裝登入自動啟動項、Mac 關掉 library validation、元件從 PyPI 裝套件但有 hash 鎖
+
+    [:octicons-arrow-right-24: 閱讀筆記](retis-terminal.md)
 
 -   :material-briefcase-search-outline:{{ .lg .middle }} **遠距工作 / 接案平台整理**
 
@@ -245,14 +253,6 @@
     `2026-10-30` Uncle Bob(Robert C. Martin)把 poteto-mode 的原則砍到只剩一份約 140 行的 SKILL.md:Make it Work → Make it Right → Practice 三段,每條原則壓成兩三句祈使句,並強制 TDD;最大差異是把『寫得好不好』交給自己寫的三個確定性工具把關(crapper 的 CRAP < 10、dryer 的重複度 < 0.8、mutator 的突變測試)。5 天 4.8k★,但 repo 沒有授權檔
 
     [:octicons-arrow-right-24: 閱讀筆記](ub-mode.md)
-
--   :material-timer-sand:{{ .lg .middle }} **hftbacktest**
-
-    ---
-
-    `2026-10-28` nkaz001 的高頻交易 / 造市回測框架:用逐筆 L2/L3 訂單簿重建市場,模擬掛單在佇列中的位置、行情與下單兩種延遲,讓回測結果盡量對得上實盤;Rust 核心 + Python(Numba njit)介面,同一份 Rust 策略能直接接 Binance Futures / Bybit 實盤。5k★、MIT,但 master 自 2025-12 後沒有新 commit
-
-    [:octicons-arrow-right-24: 閱讀筆記](hftbacktest.md)
 
 </div>
 
