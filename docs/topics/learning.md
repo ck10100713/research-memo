@@ -1,9 +1,10 @@
 # 學習資源
 
-本分類收錄 31 篇研究筆記。
+本分類收錄 32 篇研究筆記。
 
 | 日期 | 筆記 | 摘要 |
 | --- | --- | --- |
+| 2026-12-09 | [J.P. Morgan Python Training](../jpmorgan-python-training.md) | 摩根大通給交易員和業務分析師的 Python 入門課，14.5K stars、Apache-2.0：10 本 notebook 從 Jupyter 基礎一路到用 Monte Carlo 算 straddle、拿 Alpha Vantage 財報算 Altman Z'' 信用評等。2026-08 剛翻新到 Python 3.11，但 lockfile 漏了 lxml、missingno，perspective 5.x 也拿掉了 psp，好幾本照著跑會壞 |
 | 2026-11-23 | [OpenAI Cookbook](../openai-cookbook.md) | OpenAI 官方 77K stars 的 API 食譜庫：325 篇條目有 204 篇已封存，真正值得看的是 2026 新增的 Agents API 應用與 11 家 sandbox 整合，加上一份 registry.yaml 驅動整個網站的出版流程 |
 | 2026-11-10 | [AI On-Duty（AI 自動化工作流：困難部分）](../ai-onduty.md) | 繁中策展影片課，主題是排程與 CI/CD：GitHub Actions、Cloudflare Cron Triggers、把 Claude Code 放進 CI。13 章 49 單元 201 支影片，每個單元對照 2026 官方文件標時效（49 單元查 29 個，17 個已飄移），repo 本身用週排程驗連結、死了自動開 issue |
 | 2026-10-27 | [HowToLiveBetter(高性价比人生指南)](../howtolivebetter.md) | 簡中《高性价比人生指南》:34 節 767 條人生建議(健康、急救、省錢、法律紅線、勞保醫保、婚育、創業合規),每條寫明成本、收益、證據等級 A/B/C 和原始文獻;純 Markdown 當資料庫,靜態檢索頁 + CI 檢查寫作規範,附一個讓 Claude Code 照書回答的 skill。兩個月 7 萬星,法規部分只適用中國大陸 |

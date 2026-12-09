@@ -160,6 +160,7 @@ nav:
       - mattpocock skills: mattpocock-skills.md
       - usage (aqua5230 menu bar tracker): aqua-usage-menubar.md
       - Tech Leads Club Agent Skills: tlc-agent-skills.md
+      - Uber Agent Skills 評測（月 100 萬次呼叫）: uber-agent-skills-evals.md
       - Claude Cowork Dispatch: dispatch.md
       - dashi-taskboard（Codex Taskboard,CDP 注入看板）: dashi-taskboard.md
       - diagram-design（29.8k★ 編輯級圖表 Skill）: diagram-design.md
@@ -269,6 +270,7 @@ nav:
       - AI 圖像 Prompt Gallery 生態: ai-image-prompt-galleries.md
       - Awesome Design Systems: awesome-design-systems.md
       - Editkin（AI 原生本機影片剪輯器）: editkin.md
+      - 3D 地圖 FPV 運鏡提示詞查證: osm-blender-fpv-prompt.md
       - napali（純程式碼生成的海岸空拍）: napali.md
       - Open Design: open-design.md
       - storytold（ArtCraft / Crafting Apps）: storytold.md
@@ -373,6 +375,7 @@ nav:
       - MiniMind（3 塊錢從 0 訓練 LLM）: minimind.md
       - OpenAI Agent 建構指南: openai-practical-guide-building-agents.md
       - OpenAI Cookbook: openai-cookbook.md
+      - J.P. Morgan Python Training: jpmorgan-python-training.md
       - LY Corp ADK Agent 入門: ly-corp-adk-agent.md
       - Reference 快速參考: reference.md
       - Reverse-SynthID: reverse-synthid.md

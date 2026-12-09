@@ -3,7 +3,7 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">274</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">277</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
   <div class="stat"><div class="stat-num">2026-12-09</div><div class="stat-label">最近更新</div></div>
 </div>
@@ -24,7 +24,7 @@
 
     ---
 
-    89 篇筆記
+    90 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/coding-agent-tools.md)
 
@@ -48,7 +48,7 @@
 
     ---
 
-    8 篇筆記
+    9 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/ai-creative.md)
 
@@ -104,7 +104,7 @@
 
     ---
 
-    31 篇筆記
+    32 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/learning.md)
 
@@ -118,6 +118,22 @@
 
 <div class="grid cards" markdown>
 
+-   :material-quadcopter:{{ .lg .middle }} **3D 真實地圖 FPV 運鏡提示詞查證**
+
+    ---
+
+    `2026-12-09` 社群流傳的「3D 真實地圖 → Blender FPV 穿越機 → Colab L4 算圖 → AI 實拍化」一鍵提示詞查證：Blender 參數都合法、Gemini Omni 真的存在，但 pip 的 colab-cli 是裝錯套件（官方是 google-colab-cli）、Veo 不能吃外部影片做 v2v、Blender 4.2 已 EOL、OSM 給的只是建物輪廓加少量高度
+
+    [:octicons-arrow-right-24: 閱讀筆記](osm-blender-fpv-prompt.md)
+
+-   :material-language-python:{{ .lg .middle }} **J.P. Morgan Python Training**
+
+    ---
+
+    `2026-12-09` 摩根大通給交易員和業務分析師的 Python 入門課，14.5K stars、Apache-2.0：10 本 notebook 從 Jupyter 基礎一路到用 Monte Carlo 算 straddle、拿 Alpha Vantage 財報算 Altman Z'' 信用評等。2026-08 剛翻新到 Python 3.11，但 lockfile 漏了 lxml、missingno，perspective 5.x 也拿掉了 psp，好幾本照著跑會壞
+
+    [:octicons-arrow-right-24: 閱讀筆記](jpmorgan-python-training.md)
+
 -   :material-chart-line:{{ .lg .middle }} **Retis Terminal 公開測試版（資安審查）**
 
     ---
@@ -125,6 +141,14 @@
     `2026-12-09` 新加坡 Retis AI 的本機投研終端（配對交易、回測、模擬交易、MCP 給 AI 操作）資安審查：原始碼沒找到惡意指令，會裝登入自動啟動項、Mac 關掉 library validation、元件從 PyPI 裝套件但有 hash 鎖
 
     [:octicons-arrow-right-24: 閱讀筆記](retis-terminal.md)
+
+-   :material-car-outline:{{ .lg .middle }} **Uber：每月評測 100 萬次 Agent Skill 呼叫**
+
+    ---
+
+    `2026-12-09` Uber 工程部落格：一年內從 1 個 skill 長到 5,300+、單月 100 萬次呼叫，他們怎麼管、怎麼評、怎麼省錢。重點是三層 marketplace、spec 先行、5/80/15 的 eval 組成、70~90% 通過率才健康、ablation 對照、讓 agent 自己回報 papercut，還有一堆真實的省錢數字（Code Mode、便宜模型 subagent、把 polling 移出主 session）
+
+    [:octicons-arrow-right-24: 閱讀筆記](uber-agent-skills-evals.md)
 
 -   :material-briefcase-search-outline:{{ .lg .middle }} **遠距工作 / 接案平台整理**
 
@@ -229,30 +253,6 @@
     `2026-11-05` Google Research 的遞迴 harness 優化框架：不動模型權重，每遇到新任務就自己改 prompt / skill / script / hook 再跑，沒有標準答案也能挑出更好的 harness，並把學到的教訓存成跨任務經驗庫
 
     [:octicons-arrow-right-24: 閱讀筆記](harness2.md)
-
--   :material-lightbulb-on-outline:{{ .lg .middle }} **Agent Use Cases(agentusecases.ai)**
-
-    ---
-
-    `2026-11-05` Alex Finn 經營的 AI agent 實際用例目錄,每天從網路、X、Reddit、HN 掃描,目前收錄 1,872 筆。每筆都寫了做了什麼、結果如何(包含失敗)、要注意什麼,並附一段可以直接複製的 prompt。依 28 個 agent、11 個主題、數十個具體工作分類,Claude Code 以 256 筆居冠。適合找 agent 能做什麼的靈感,但很多筆來源只有一則貼文,沒有驗證
-
-    [:octicons-arrow-right-24: 閱讀筆記](agentusecases.md)
-
--   :material-image-filter-hdr:{{ .lg .middle }} **napali**
-
-    ---
-
-    `2026-11-03` 用 Claude Code(Opus 5.5)跑 13 輪 agent 做出來的 Na Pali 海岸無人機空拍,沒有任何貼圖、模型或圖片,地形侵蝕、FFT 海浪、浪花、礁岩、一棵棵 SDF 樹、體積雲全部在一個 5,273 行的 index.html 裡用 WebGL2 shader 算。做法是水/天/地形/植被各派一個 specialist 平行改、再合併、最後由 judge 對照實景照片打分。MIT,129★
-
-    [:octicons-arrow-right-24: 閱讀筆記](napali.md)
-
--   :material-broom:{{ .lg .middle }} **ub-mode**
-
-    ---
-
-    `2026-10-30` Uncle Bob(Robert C. Martin)把 poteto-mode 的原則砍到只剩一份約 140 行的 SKILL.md:Make it Work → Make it Right → Practice 三段,每條原則壓成兩三句祈使句,並強制 TDD;最大差異是把『寫得好不好』交給自己寫的三個確定性工具把關(crapper 的 CRAP < 10、dryer 的重複度 < 0.8、mutator 的突變測試)。5 天 4.8k★,但 repo 沒有授權檔
-
-    [:octicons-arrow-right-24: 閱讀筆記](ub-mode.md)
 
 </div>
 
