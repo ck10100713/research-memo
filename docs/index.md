@@ -3,7 +3,7 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">277</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">278</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
   <div class="stat"><div class="stat-num">2026-12-09</div><div class="stat-label">最近更新</div></div>
 </div>
@@ -32,7 +32,7 @@
 
     ---
 
-    50 篇筆記
+    51 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/quant-trading.md)
 
@@ -117,6 +117,14 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-finance:{{ .lg .middle }} **OpenBB（Open Data Platform）**
+
+    ---
+
+    `2026-12-09` 76K stars 的開源金融資料平台，2026-09 的 V5 把授權從 AGPL 改成 Apache-2.0、改名 Open Data Platform，但同時把 yfinance、FMP 等 16 個 provider 移出 repo。實測 pip install openbb 後 README 第一個範例就 AttributeError；補上 routers 後預設的 Cboe 回 403，TMX 的 AAPL 是加幣 CDR。要拿美股價格得另裝 AGPL 的 openbb-yfinance
+
+    [:octicons-arrow-right-24: 閱讀筆記](openbb.md)
 
 -   :material-quadcopter:{{ .lg .middle }} **3D 真實地圖 FPV 運鏡提示詞查證**
 
@@ -245,14 +253,6 @@
     `2026-11-05` agentusecases.ai 收錄的 1872 筆 AI agent 實際用例,翻成中文、依 11 個主題分類,每筆一句話說明做了什麼,點標題連回原頁看結果和 prompt
 
     [:octicons-arrow-right-24: 閱讀筆記](agentusecases-catalog.md)
-
--   :material-sync:{{ .lg .middle }} **Harness²（google-research/harness2）**
-
-    ---
-
-    `2026-11-05` Google Research 的遞迴 harness 優化框架：不動模型權重，每遇到新任務就自己改 prompt / skill / script / hook 再跑，沒有標準答案也能挑出更好的 harness，並把學到的教訓存成跨任務經驗庫
-
-    [:octicons-arrow-right-24: 閱讀筆記](harness2.md)
 
 </div>
 
