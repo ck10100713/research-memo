@@ -245,6 +245,7 @@ nav:
       - QuantDinger: quantdinger.md
       - Rebalancing Frequency for Kelly Portfolios: rebalancing-frequency-kelly-portfolios.md
       - Retis Terminal（資安審查）: retis-terminal.md
+      - Blave Agent（資安審查）: blave-agent.md
       - Risk-Sensitive Decision Making: risk-sensitive-decision-making.md
       - Robust Log-Optimal Hyperplane: robust-log-optimal-hyperplane.md
       - Robust Optimal Linear Feedback Trading: robust-optimal-linear-feedback-trading.md

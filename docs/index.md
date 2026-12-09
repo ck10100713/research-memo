@@ -3,7 +3,7 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">278</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">279</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
   <div class="stat"><div class="stat-num">2026-12-09</div><div class="stat-label">最近更新</div></div>
 </div>
@@ -32,7 +32,7 @@
 
     ---
 
-    51 篇筆記
+    52 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/quant-trading.md)
 
@@ -117,6 +117,14 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-robot-industrial-outline:{{ .lg .middle }} **Blave Agent（資安審查）**
+
+    ---
+
+    `2026-12-09` 台灣 Blave 做的開源桌面 app（Apache-2.0）：讓 Claude Code / Codex 把交易想法寫成策略、回測、接 8 家加密貨幣交易所和永豐、群益、統一期貨自動下單。資安設計少見地認真，LLM 金鑰和帳號 token 都走本機轉送不讓 agent 碰到，讀網頁的排程回合沒有 shell；但聊天回合是 bypassPermissions，交易所金鑰明文放在 agent 讀得到的 .env，遙測預設開啟
+
+    [:octicons-arrow-right-24: 閱讀筆記](blave-agent.md)
 
 -   :material-finance:{{ .lg .middle }} **OpenBB（Open Data Platform）**
 
@@ -245,14 +253,6 @@
     `2026-11-05` 黑客松作品：拿 Meta muse-wonder-1.0 逐句審稿，每句判 SUPPORTED / CONTRADICTED / NOT_ESTABLISHED / NEEDS_HUMAN_REVIEW，引文在本機逐字對回原文；改稿後舊審查自動變 STALE。純 Python 標準函式庫，對 API 金鑰、送出同意、網路出口的防護做得很重
 
     [:octicons-arrow-right-24: 閱讀筆記](muse-evidence-review-core.md)
-
--   :material-format-list-bulleted-type:{{ .lg .middle }} **Agent Use Cases 全目錄（1872 筆）**
-
-    ---
-
-    `2026-11-05` agentusecases.ai 收錄的 1872 筆 AI agent 實際用例,翻成中文、依 11 個主題分類,每筆一句話說明做了什麼,點標題連回原頁看結果和 prompt
-
-    [:octicons-arrow-right-24: 閱讀筆記](agentusecases-catalog.md)
 
 </div>
 
