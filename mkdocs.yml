@@ -232,6 +232,7 @@ nav:
       - Kelly Betting Too Conservative: kelly-betting-too-conservative.md
       - Leveraged ETF Compounding: leveraged-etf-compounding.md
       - Markowitz Inefficiency Drawdown: markowitz-inefficiency-drawdown.md
+      - NautilusTrader（v2 Rust 交易引擎）: nautilus-trader.md
       - Positive Solutions of Delay Equation: positive-solutions-delay-equation.md
       - Frequency-Based Optimal Portfolio with Costs: frequency-based-optimal-portfolio-costs.md
       - GS Quant（Goldman Sachs 量化工具包）: gs-quant.md

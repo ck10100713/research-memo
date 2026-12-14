@@ -1,9 +1,10 @@
 # 量化交易
 
-本分類收錄 52 篇研究筆記。
+本分類收錄 53 篇研究筆記。
 
 | 日期 | 筆記 | 摘要 |
 | --- | --- | --- |
+| 2026-12-14 | [NautilusTrader](../nautilus-trader.md) | 32K stars 的事件驅動交易引擎，回測和實盤用同一份策略碼。2026-08 起整個搬到 v2：拿掉 Cython，核心全改 Rust、Python 改用 PyO3 綁定，v1 只剩約三個月的資安修補。v2 還在 RC（rc11），pip 不加 --pre 會裝到 API 不相容的 v1；開源範圍刻意只做單機，不做 UI、分散式回測和 AI/ML 工具 |
 | 2026-12-09 | [OpenBB（Open Data Platform）](../openbb.md) | 76K stars 的開源金融資料平台，2026-09 的 V5 把授權從 AGPL 改成 Apache-2.0、改名 Open Data Platform，但同時把 yfinance、FMP 等 16 個 provider 移出 repo。實測 pip install openbb 後 README 第一個範例就 AttributeError；補上 routers 後預設的 Cboe 回 403，TMX 的 AAPL 是加幣 CDR。要拿美股價格得另裝 AGPL 的 openbb-yfinance |
 | 2026-12-09 | [Retis Terminal 公開測試版（資安審查）](../retis-terminal.md) | 新加坡 Retis AI 的本機投研終端（配對交易、回測、模擬交易、MCP 給 AI 操作）資安審查：原始碼沒找到惡意指令，會裝登入自動啟動項、Mac 關掉 library validation、元件從 PyPI 裝套件但有 hash 鎖 |
 | 2026-12-09 | [Blave Agent（資安審查）](../blave-agent.md) | 台灣 Blave 做的開源桌面 app（Apache-2.0）：讓 Claude Code / Codex 把交易想法寫成策略、回測、接 8 家加密貨幣交易所和永豐、群益、統一期貨自動下單。資安設計少見地認真，LLM 金鑰和帳號 token 都走本機轉送不讓 agent 碰到，讀網頁的排程回合沒有 shell；但聊天回合是 bypassPermissions，交易所金鑰明文放在 agent 讀得到的 .env，遙測預設開啟 |

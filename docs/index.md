@@ -3,9 +3,9 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">280</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">281</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
-  <div class="stat"><div class="stat-num">2026-12-09</div><div class="stat-label">最近更新</div></div>
+  <div class="stat"><div class="stat-num">2026-12-14</div><div class="stat-label">最近更新</div></div>
 </div>
 
 ## 分類導覽
@@ -32,7 +32,7 @@
 
     ---
 
-    52 篇筆記
+    53 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/quant-trading.md)
 
@@ -117,6 +117,14 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-ferry:{{ .lg .middle }} **NautilusTrader**
+
+    ---
+
+    `2026-12-14` 32K stars 的事件驅動交易引擎，回測和實盤用同一份策略碼。2026-08 起整個搬到 v2：拿掉 Cython，核心全改 Rust、Python 改用 PyO3 綁定，v1 只剩約三個月的資安修補。v2 還在 RC（rc11），pip 不加 --pre 會裝到 API 不相容的 v1；開源範圍刻意只做單機，不做 UI、分散式回測和 AI/ML 工具
+
+    [:octicons-arrow-right-24: 閱讀筆記](nautilus-trader.md)
 
 -   :material-robot-industrial-outline:{{ .lg .middle }} **Blave Agent（資安審查）**
 
@@ -245,14 +253,6 @@
     `2026-11-12` Jane Street 開源的第一個 agent skill：把 LLM 變成嚴格的蘇格拉底式家教，先診斷程度、拆 0-5 級技能地圖，一次只問一題、答錯不給答案、穿插無預警複習，全部子技能到 4/5 才結業；純 prompt、沒有任何程式碼
 
     [:octicons-arrow-right-24: 閱讀筆記](skill-socratic-tutor.md)
-
--   :material-clock-alert-outline:{{ .lg .middle }} **AI On-Duty（AI 自動化工作流：困難部分）**
-
-    ---
-
-    `2026-11-10` 繁中策展影片課，主題是排程與 CI/CD：GitHub Actions、Cloudflare Cron Triggers、把 Claude Code 放進 CI。13 章 49 單元 201 支影片，每個單元對照 2026 官方文件標時效（49 單元查 29 個，17 個已飄移），repo 本身用週排程驗連結、死了自動開 issue
-
-    [:octicons-arrow-right-24: 閱讀筆記](ai-onduty.md)
 
 </div>
 
