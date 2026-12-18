@@ -1,9 +1,10 @@
 # AI 應用
 
-本分類收錄 30 篇研究筆記。
+本分類收錄 31 篇研究筆記。
 
 | 日期 | 筆記 | 摘要 |
 | --- | --- | --- |
+| 2026-12-18 | [RiiCH（LINE ＋ AI 人脈助理）](../riich.md) | 台灣「人脈數據」出的桌面 App：用「登入中的裝置」接個人 LINE，丟給你自己的 Claude / ChatGPT 建人脈檔案、列待回訊息、畫人脈圖，另有跨用戶加密配對的「商機時報」。閉源、免費、Mac 版沒簽章，LINE 帳號被限制的風險由使用者自負 |
 | 2026-12-09 | [靠幫企業導入 AI 年收 450 萬美元（Mixergy 訪談）](../mixergy-ai-implementation-4-5m.md) | Mixergy 訪談 GenAIPI 創辦人 Jon Cheney：用「兼職 AI 長」月費 1.5~2 萬美元包企業導入 AI，自稱一年多做到 450 萬美元 ARR；營收全是本人口述、沒有第三方佐證 |
 | 2026-11-27 | [LINE AI 回覆（LineAiReply）](../line-ai-reply.md) | 免 root 的 Android App：攔 LINE 通知 → 丟給 Gemini/OpenAI 擬回覆 → 用通知的 RemoteInput 直接代回，不用開 LINE |
 | 2026-11-27 | [幻訊 PhantomCheck](../phantomcheck.md) | Android 防詐訊息管家：攔所有 App 的通知預覽（不觸發已讀）→ 情報預查 + 多 Provider AI 判詐騙，附 Windows 桌面端區網同步 |

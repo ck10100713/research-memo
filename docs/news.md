@@ -8,6 +8,7 @@
 
 | 日期 | 類型 | 文章 |
 | --- | --- | --- |
+| 2026-12-18 | AI 應用 | [RiiCH（LINE ＋ AI 人脈助理）](riich.md) |
 | 2026-12-14 | 量化交易 | [NautilusTrader](nautilus-trader.md) |
 | 2026-12-09 | 量化交易 | [Blave Agent（資安審查）](blave-agent.md) |
 | 2026-12-09 | 量化交易 | [OpenBB（Open Data Platform）](openbb.md) |
@@ -296,6 +297,8 @@
 
 #### 12 月
 
+- `2026-12-18` [RiiCH（LINE ＋ AI 人脈助理）](riich.md)  
+  台灣「人脈數據」出的桌面 App：用「登入中的裝置」接個人 LINE，丟給你自己的 Claude / ChatGPT 建人脈檔案、列待回訊息、畫人脈圖，另有跨用戶加密配對的「商機時報」。閉源、免費、Mac 版沒簽章，LINE 帳號被限制的風險由使用者自負
 - `2026-12-14` [NautilusTrader](nautilus-trader.md)  
   32K stars 的事件驅動交易引擎，回測和實盤用同一份策略碼。2026-08 起整個搬到 v2：拿掉 Cython，核心全改 Rust、Python 改用 PyO3 綁定，v1 只剩約三個月的資安修補。v2 還在 RC（rc11），pip 不加 --pre 會裝到 API 不相容的 v1；開源範圍刻意只做單機，不做 UI、分散式回測和 AI/ML 工具
 - `2026-12-09` [Blave Agent（資安審查）](blave-agent.md)  
@@ -923,7 +926,7 @@
 
 ### AI 應用
 
-[AI 虛擬人 Widget（ai-avatar-bot）](ai-avatar-bot.md)、[ai-job-search](ai-job-search.md)、[AI Real Estate Assistant](ai-real-estate-assistant.md)、[abogen](abogen.md)、[AppFlowy — 開源 AI 協作工作區](appflowy.md)、[Cabinet — AI-First 知識庫與新創作業系統](cabinet.md)、[Career-Ops](career-ops.md)、[Deep-Live-Cam](deep-live-cam.md)、[FlyAI Skill](flyai-skill.md)、[ITA Matrix 機票搜尋引擎](ita-matrix.md)、[Koharu](koharu.md)、[lecture-to-notes](lecture-to-notes.md)、[LINE AI 回覆（LineAiReply）](line-ai-reply.md)、[幻訊 PhantomCheck](phantomcheck.md)、[LINE Chatbot Boilerplate](line-chatbot-boilerplate.md)、[LINE Bot Multimodal RAG (kkdai)](linebot-multimodal-rag.md)、[MemPalace](mempalace.md)、[MUSE Evidence Review Core](muse-evidence-review-core.md)、[n8n-workflows](n8n-workflows.md)、[notebooklm-py](notebooklm-py.md)、[OpenHuman](openhuman.md)、[OpenClam](openclam.md)、[OpenDataLoader PDF](opendataloader-pdf.md)、[pdf-inspector](pdf-inspector.md)、[Ramp AI Agents — $32B 公司如何讓 AI Agent 主導一切](ramp-ai-agents.md)、[靠幫企業導入 AI 年收 450 萬美元（Mixergy 訪談）](mixergy-ai-implementation-4-5m.md)、[Trend Monitor](trend-monitor.md)、[VoiceStudio](voicestudio.md)、[tw-house-ops](tw-house-ops.md)、[Wan2GP(WanGP)](wan2gp.md)
+[AI 虛擬人 Widget（ai-avatar-bot）](ai-avatar-bot.md)、[ai-job-search](ai-job-search.md)、[AI Real Estate Assistant](ai-real-estate-assistant.md)、[abogen](abogen.md)、[AppFlowy — 開源 AI 協作工作區](appflowy.md)、[Cabinet — AI-First 知識庫與新創作業系統](cabinet.md)、[Career-Ops](career-ops.md)、[Deep-Live-Cam](deep-live-cam.md)、[FlyAI Skill](flyai-skill.md)、[ITA Matrix 機票搜尋引擎](ita-matrix.md)、[Koharu](koharu.md)、[lecture-to-notes](lecture-to-notes.md)、[LINE AI 回覆（LineAiReply）](line-ai-reply.md)、[RiiCH（LINE ＋ AI 人脈助理）](riich.md)、[幻訊 PhantomCheck](phantomcheck.md)、[LINE Chatbot Boilerplate](line-chatbot-boilerplate.md)、[LINE Bot Multimodal RAG (kkdai)](linebot-multimodal-rag.md)、[MemPalace](mempalace.md)、[MUSE Evidence Review Core](muse-evidence-review-core.md)、[n8n-workflows](n8n-workflows.md)、[notebooklm-py](notebooklm-py.md)、[OpenHuman](openhuman.md)、[OpenClam](openclam.md)、[OpenDataLoader PDF](opendataloader-pdf.md)、[pdf-inspector](pdf-inspector.md)、[Ramp AI Agents — $32B 公司如何讓 AI Agent 主導一切](ramp-ai-agents.md)、[靠幫企業導入 AI 年收 450 萬美元（Mixergy 訪談）](mixergy-ai-implementation-4-5m.md)、[Trend Monitor](trend-monitor.md)、[VoiceStudio](voicestudio.md)、[tw-house-ops](tw-house-ops.md)、[Wan2GP(WanGP)](wan2gp.md)
 
 ### OSINT / 情報工具
 

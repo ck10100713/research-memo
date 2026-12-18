@@ -3,9 +3,9 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">281</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">282</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
-  <div class="stat"><div class="stat-num">2026-12-14</div><div class="stat-label">最近更新</div></div>
+  <div class="stat"><div class="stat-num">2026-12-18</div><div class="stat-label">最近更新</div></div>
 </div>
 
 ## 分類導覽
@@ -56,7 +56,7 @@
 
     ---
 
-    30 篇筆記
+    31 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/ai-apps.md)
 
@@ -117,6 +117,14 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-account-network-outline:{{ .lg .middle }} **RiiCH（LINE ＋ AI 人脈助理）**
+
+    ---
+
+    `2026-12-18` 台灣「人脈數據」出的桌面 App：用「登入中的裝置」接個人 LINE，丟給你自己的 Claude / ChatGPT 建人脈檔案、列待回訊息、畫人脈圖，另有跨用戶加密配對的「商機時報」。閉源、免費、Mac 版沒簽章，LINE 帳號被限制的風險由使用者自負
+
+    [:octicons-arrow-right-24: 閱讀筆記](riich.md)
 
 -   :material-ferry:{{ .lg .middle }} **NautilusTrader**
 
@@ -245,14 +253,6 @@
     `2026-11-12` Chrome 團隊（加上 Edge、Firefox、MDN）出的 coding agent skill：agent 寫前端前先用本機 CLI 搜 209 篇現代 Web 指南，拿到 dialog、popover、anchor positioning 這類原生寫法和 Baseline 相容資料，避免它照訓練資料寫舊式 JS；官方 eval 說能把通過率從五成多拉到八、九成
 
     [:octicons-arrow-right-24: 閱讀筆記](modern-web-guidance.md)
-
--   :material-school-outline:{{ .lg .middle }} **socratic-tutor（Jane Street 蘇格拉底家教 Skill）**
-
-    ---
-
-    `2026-11-12` Jane Street 開源的第一個 agent skill：把 LLM 變成嚴格的蘇格拉底式家教，先診斷程度、拆 0-5 級技能地圖，一次只問一題、答錯不給答案、穿插無預警複習，全部子技能到 4/5 才結業；純 prompt、沒有任何程式碼
-
-    [:octicons-arrow-right-24: 閱讀筆記](skill-socratic-tutor.md)
 
 </div>
 
