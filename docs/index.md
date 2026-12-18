@@ -122,7 +122,7 @@
 
     ---
 
-    `2026-12-18` 台灣「人脈數據」出的桌面 App：用「登入中的裝置」接個人 LINE，丟給你自己的 Claude / ChatGPT 建人脈檔案、列待回訊息、畫人脈圖，另有跨用戶加密配對的「商機時報」。閉源、免費、Mac 版沒簽章，LINE 帳號被限制的風險由使用者自負
+    `2026-12-18` 台灣「人脈數據」出的 Electron 桌面 App：用 linejs 偽裝 Android 副裝置接個人 LINE，開本機 MCP 給你的 Claude Code／Claude 桌面版／Codex 建人脈檔案、列待回、代發訊息；「商機時報」借 LINE 的 X25519 E2EE 金鑰做好友間加密配對。閉源、Mac 未簽章，已拆包讀原始碼確認
 
     [:octicons-arrow-right-24: 閱讀筆記](riich.md)
 
