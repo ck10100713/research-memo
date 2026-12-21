@@ -3,7 +3,7 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">283</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">284</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
   <div class="stat"><div class="stat-num">2026-12-21</div><div class="stat-label">最近更新</div></div>
 </div>
@@ -96,7 +96,7 @@
 
     ---
 
-    8 篇筆記
+    9 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/awesome-lists.md)
 
@@ -125,6 +125,14 @@
     `2026-12-21` shipwithmuse 是 Mohith Kumar 整理的 Meta Muse 使用案例目錄,2026-12-21 收錄 1,249 筆,每筆附原始貼文/repo/影片連結。最大類是生活跑腿(259 筆):議價帳單、退費、訂閱稽核、訂票;其次是本地開源模型 Glimmer(200)、寫程式與開發工具(192)、benchmark 與研究(146)。案例多為單一貼文自述、未獨立驗證,適合找靈感與看 Muse 能做什麼,不適合當成效證據
 
     [:octicons-arrow-right-24: 閱讀筆記](shipwithmuse.md)
+
+-   :material-lightbulb-on-outline:{{ .lg .middle }} **Use of Muse(Meta Muse 指南)**
+
+    ---
+
+    `2026-12-21` Use of Muse 是 Tyler Blake 經營的 Meta Muse 真實使用案例社群目錄(317 筆、14 分類,與 Meta 無關),guides 區有 57 篇繁中指南,每篇固定用目錄裡 7 個真實故事加可複製 prompt 教一件事:省錢、旅遊、收件匣、小生意、定價、安全,還有跟 ChatGPT/Claude/Gemini/Perplexity 的對決。跟 shipwithmuse 比,這裡只收個人 agent 的生活/工作案例,沒有 Glimmer 本地模型、benchmark 與開發者生態;案例一樣是單一貼文自述、未獨立驗證
+
+    [:octicons-arrow-right-24: 閱讀筆記](useofmuse.md)
 
 -   :material-account-network-outline:{{ .lg .middle }} **RiiCH（LINE ＋ AI 人脈助理）**
 
@@ -245,14 +253,6 @@
     `2026-11-23` OpenAI 官方 77K stars 的 API 食譜庫：325 篇條目有 204 篇已封存，真正值得看的是 2026 新增的 Agents API 應用與 11 家 sandbox 整合，加上一份 registry.yaml 驅動整個網站的出版流程
 
     [:octicons-arrow-right-24: 閱讀筆記](openai-cookbook.md)
-
--   :material-console-network:{{ .lg .middle }} **Herdr**
-
-    ---
-
-    `2026-11-16` 給 coding agent 用的 tmux：Rust 單一執行檔的終端多工器，能判斷每個 pane 裡的 agent 是 working、blocked 還是 idle，並讓 agent 透過 CLI / socket API 互相派工，8 個月 51k stars
-
-    [:octicons-arrow-right-24: 閱讀筆記](herdr.md)
 
 </div>
 
