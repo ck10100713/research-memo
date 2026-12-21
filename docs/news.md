@@ -8,6 +8,8 @@
 
 | 日期 | 類型 | 文章 |
 | --- | --- | --- |
+| 2026-12-21 | AI 應用 | [Studio Apps Connector Hub](studioapps-connector-hub.md) |
+| 2026-12-21 | AI 應用 | [Muse Trades](muse-trades.md) |
 | 2026-12-18 | AI 應用 | [RiiCH（LINE ＋ AI 人脈助理）](riich.md) |
 | 2026-12-14 | 量化交易 | [NautilusTrader](nautilus-trader.md) |
 | 2026-12-09 | 量化交易 | [Blave Agent（資安審查）](blave-agent.md) |
@@ -297,6 +299,10 @@
 
 #### 12 月
 
+- `2026-12-21` [Studio Apps Connector Hub](studioapps-connector-hub.md)  
+  一個 Cloudflare Worker 用網域分流掛七個印度向的 Meta Muse connector（GST、退款追蹤、收款催帳、求職、考試、帳單），大部分回寫死的 demo 資料。架構和「Muse 讀 Gmail、自家 API 只負責解析」的分工可以參考；但驗證用公開的 demo token、使用者身分直接信 header，線上的訂單資料任何人都能讀寫
+- `2026-12-21` [Muse Trades](muse-trades.md)  
+  給 Meta Muse 用的 HVAC／水電報價預約 API：報價區間、鎖時段 15 分鐘、收訂金、成立預約，一千行 Next.js。最值得抄的是 llms.txt 那份給 agent 的操作守則；但資料全放記憶體、時區用 UTC、店家後台沒驗證，旗艦案例「冷氣壞了」還會讓預約不佔時段，可以被重複訂走
 - `2026-12-18` [RiiCH（LINE ＋ AI 人脈助理）](riich.md)  
   台灣「人脈數據」出的 Electron 桌面 App：用 linejs 偽裝 Android 副裝置接個人 LINE，開本機 MCP 給你的 Claude Code／Claude 桌面版／Codex 建人脈檔案、列待回、代發訊息；「商機時報」借 LINE 的 X25519 E2EE 金鑰做好友間加密配對。閉源、Mac 未簽章，已拆包讀原始碼確認
 - `2026-12-14` [NautilusTrader](nautilus-trader.md)  
@@ -926,7 +932,7 @@
 
 ### AI 應用
 
-[AI 虛擬人 Widget（ai-avatar-bot）](ai-avatar-bot.md)、[ai-job-search](ai-job-search.md)、[AI Real Estate Assistant](ai-real-estate-assistant.md)、[abogen](abogen.md)、[AppFlowy — 開源 AI 協作工作區](appflowy.md)、[Cabinet — AI-First 知識庫與新創作業系統](cabinet.md)、[Career-Ops](career-ops.md)、[Deep-Live-Cam](deep-live-cam.md)、[FlyAI Skill](flyai-skill.md)、[ITA Matrix 機票搜尋引擎](ita-matrix.md)、[Koharu](koharu.md)、[lecture-to-notes](lecture-to-notes.md)、[LINE AI 回覆（LineAiReply）](line-ai-reply.md)、[RiiCH（LINE ＋ AI 人脈助理）](riich.md)、[幻訊 PhantomCheck](phantomcheck.md)、[LINE Chatbot Boilerplate](line-chatbot-boilerplate.md)、[LINE Bot Multimodal RAG (kkdai)](linebot-multimodal-rag.md)、[MemPalace](mempalace.md)、[MUSE Evidence Review Core](muse-evidence-review-core.md)、[n8n-workflows](n8n-workflows.md)、[notebooklm-py](notebooklm-py.md)、[OpenHuman](openhuman.md)、[OpenClam](openclam.md)、[OpenDataLoader PDF](opendataloader-pdf.md)、[pdf-inspector](pdf-inspector.md)、[Ramp AI Agents — $32B 公司如何讓 AI Agent 主導一切](ramp-ai-agents.md)、[靠幫企業導入 AI 年收 450 萬美元（Mixergy 訪談）](mixergy-ai-implementation-4-5m.md)、[Trend Monitor](trend-monitor.md)、[VoiceStudio](voicestudio.md)、[tw-house-ops](tw-house-ops.md)、[Wan2GP(WanGP)](wan2gp.md)
+[AI 虛擬人 Widget（ai-avatar-bot）](ai-avatar-bot.md)、[ai-job-search](ai-job-search.md)、[AI Real Estate Assistant](ai-real-estate-assistant.md)、[abogen](abogen.md)、[AppFlowy — 開源 AI 協作工作區](appflowy.md)、[Cabinet — AI-First 知識庫與新創作業系統](cabinet.md)、[Career-Ops](career-ops.md)、[Deep-Live-Cam](deep-live-cam.md)、[FlyAI Skill](flyai-skill.md)、[ITA Matrix 機票搜尋引擎](ita-matrix.md)、[Koharu](koharu.md)、[lecture-to-notes](lecture-to-notes.md)、[LINE AI 回覆（LineAiReply）](line-ai-reply.md)、[RiiCH（LINE ＋ AI 人脈助理）](riich.md)、[幻訊 PhantomCheck](phantomcheck.md)、[LINE Chatbot Boilerplate](line-chatbot-boilerplate.md)、[LINE Bot Multimodal RAG (kkdai)](linebot-multimodal-rag.md)、[MemPalace](mempalace.md)、[MUSE Evidence Review Core](muse-evidence-review-core.md)、[Muse Trades](muse-trades.md)、[n8n-workflows](n8n-workflows.md)、[notebooklm-py](notebooklm-py.md)、[OpenHuman](openhuman.md)、[OpenClam](openclam.md)、[OpenDataLoader PDF](opendataloader-pdf.md)、[pdf-inspector](pdf-inspector.md)、[Ramp AI Agents — $32B 公司如何讓 AI Agent 主導一切](ramp-ai-agents.md)、[Studio Apps Connector Hub](studioapps-connector-hub.md)、[靠幫企業導入 AI 年收 450 萬美元（Mixergy 訪談）](mixergy-ai-implementation-4-5m.md)、[Trend Monitor](trend-monitor.md)、[VoiceStudio](voicestudio.md)、[tw-house-ops](tw-house-ops.md)、[Wan2GP(WanGP)](wan2gp.md)
 
 ### OSINT / 情報工具
 

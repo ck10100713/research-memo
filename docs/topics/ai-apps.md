@@ -1,9 +1,11 @@
 # AI 應用
 
-本分類收錄 31 篇研究筆記。
+本分類收錄 33 篇研究筆記。
 
 | 日期 | 筆記 | 摘要 |
 | --- | --- | --- |
+| 2026-12-21 | [Muse Trades](../muse-trades.md) | 給 Meta Muse 用的 HVAC／水電報價預約 API：報價區間、鎖時段 15 分鐘、收訂金、成立預約，一千行 Next.js。最值得抄的是 llms.txt 那份給 agent 的操作守則；但資料全放記憶體、時區用 UTC、店家後台沒驗證，旗艦案例「冷氣壞了」還會讓預約不佔時段，可以被重複訂走 |
+| 2026-12-21 | [Studio Apps Connector Hub](../studioapps-connector-hub.md) | 一個 Cloudflare Worker 用網域分流掛七個印度向的 Meta Muse connector（GST、退款追蹤、收款催帳、求職、考試、帳單），大部分回寫死的 demo 資料。架構和「Muse 讀 Gmail、自家 API 只負責解析」的分工可以參考；但驗證用公開的 demo token、使用者身分直接信 header，線上的訂單資料任何人都能讀寫 |
 | 2026-12-18 | [RiiCH（LINE ＋ AI 人脈助理）](../riich.md) | 台灣「人脈數據」出的 Electron 桌面 App：用 linejs 偽裝 Android 副裝置接個人 LINE，開本機 MCP 給你的 Claude Code／Claude 桌面版／Codex 建人脈檔案、列待回、代發訊息；「商機時報」借 LINE 的 X25519 E2EE 金鑰做好友間加密配對。閉源、Mac 未簽章，已拆包讀原始碼確認 |
 | 2026-12-09 | [靠幫企業導入 AI 年收 450 萬美元（Mixergy 訪談）](../mixergy-ai-implementation-4-5m.md) | Mixergy 訪談 GenAIPI 創辦人 Jon Cheney：用「兼職 AI 長」月費 1.5~2 萬美元包企業導入 AI，自稱一年多做到 450 萬美元 ARR；營收全是本人口述、沒有第三方佐證 |
 | 2026-11-27 | [LINE AI 回覆（LineAiReply）](../line-ai-reply.md) | 免 root 的 Android App：攔 LINE 通知 → 丟給 Gemini/OpenAI 擬回覆 → 用通知的 RemoteInput 直接代回，不用開 LINE |

@@ -3,9 +3,9 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">282</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">284</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
-  <div class="stat"><div class="stat-num">2026-12-18</div><div class="stat-label">最近更新</div></div>
+  <div class="stat"><div class="stat-num">2026-12-21</div><div class="stat-label">最近更新</div></div>
 </div>
 
 ## 分類導覽
@@ -56,7 +56,7 @@
 
     ---
 
-    31 篇筆記
+    33 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/ai-apps.md)
 
@@ -117,6 +117,22 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-hub-outline:{{ .lg .middle }} **Studio Apps Connector Hub**
+
+    ---
+
+    `2026-12-21` 一個 Cloudflare Worker 用網域分流掛七個印度向的 Meta Muse connector（GST、退款追蹤、收款催帳、求職、考試、帳單），大部分回寫死的 demo 資料。架構和「Muse 讀 Gmail、自家 API 只負責解析」的分工可以參考；但驗證用公開的 demo token、使用者身分直接信 header，線上的訂單資料任何人都能讀寫
+
+    [:octicons-arrow-right-24: 閱讀筆記](studioapps-connector-hub.md)
+
+-   :material-wrench-outline:{{ .lg .middle }} **Muse Trades**
+
+    ---
+
+    `2026-12-21` 給 Meta Muse 用的 HVAC／水電報價預約 API：報價區間、鎖時段 15 分鐘、收訂金、成立預約，一千行 Next.js。最值得抄的是 llms.txt 那份給 agent 的操作守則；但資料全放記憶體、時區用 UTC、店家後台沒驗證，旗艦案例「冷氣壞了」還會讓預約不佔時段，可以被重複訂走
+
+    [:octicons-arrow-right-24: 閱讀筆記](muse-trades.md)
 
 -   :material-account-network-outline:{{ .lg .middle }} **RiiCH（LINE ＋ AI 人脈助理）**
 
@@ -237,22 +253,6 @@
     `2026-11-23` OpenAI 官方 77K stars 的 API 食譜庫：325 篇條目有 204 篇已封存，真正值得看的是 2026 新增的 Agents API 應用與 11 家 sandbox 整合，加上一份 registry.yaml 驅動整個網站的出版流程
 
     [:octicons-arrow-right-24: 閱讀筆記](openai-cookbook.md)
-
--   :material-console-network:{{ .lg .middle }} **Herdr**
-
-    ---
-
-    `2026-11-16` 給 coding agent 用的 tmux：Rust 單一執行檔的終端多工器，能判斷每個 pane 裡的 agent 是 working、blocked 還是 idle，並讓 agent 透過 CLI / socket API 互相派工，8 個月 51k stars
-
-    [:octicons-arrow-right-24: 閱讀筆記](herdr.md)
-
--   :material-web:{{ .lg .middle }} **Modern Web Guidance（GoogleChrome/modern-web-guidance）**
-
-    ---
-
-    `2026-11-12` Chrome 團隊（加上 Edge、Firefox、MDN）出的 coding agent skill：agent 寫前端前先用本機 CLI 搜 209 篇現代 Web 指南，拿到 dialog、popover、anchor positioning 這類原生寫法和 Baseline 相容資料，避免它照訓練資料寫舊式 JS；官方 eval 說能把通過率從五成多拉到八、九成
-
-    [:octicons-arrow-right-24: 閱讀筆記](modern-web-guidance.md)
 
 </div>
 
