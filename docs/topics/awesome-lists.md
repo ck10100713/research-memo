@@ -1,9 +1,10 @@
 # 資源彙整 / Awesome List
 
-本分類收錄 7 篇研究筆記。
+本分類收錄 8 篇研究筆記。
 
 | 日期 | 筆記 | 摘要 |
 | --- | --- | --- |
+| 2026-12-21 | [shipwithmuse(Meta Muse 使用案例)](../shipwithmuse.md) | shipwithmuse 是 Mohith Kumar 整理的 Meta Muse 使用案例目錄,2026-12-21 收錄 1,249 筆,每筆附原始貼文/repo/影片連結。最大類是生活跑腿(259 筆):議價帳單、退費、訂閱稽核、訂票;其次是本地開源模型 Glimmer(200)、寫程式與開發工具(192)、benchmark 與研究(146)。案例多為單一貼文自述、未獨立驗證,適合找靈感與看 Muse 能做什麼,不適合當成效證據 |
 | 2026-12-09 | [遠距工作 / 接案平台整理](../remote-work-platforms.md) | 社群流傳的 13 個遠距 / 接案 / AI 外包平台查證：求職者全部免費，抽成從 0%（Toptal、Braintrust）到 20%（Fiverr）；DataAnnotation 只收英語系六國，台灣人基本上進不去 |
 | 2026-11-27 | [投行免費研究報告來源](../bank-research-free-sources.md) | 16 家投行 / 研究機構的公開研究頁實測：免費的是展望、專題、podcast，個股與完整賣方報告全部要客戶登入；附每家值得追的系列與一家自薦的 Substack |
 | 2026-11-05 | [Agent Use Cases(agentusecases.ai)](../agentusecases.md) | Alex Finn 經營的 AI agent 實際用例目錄,每天從網路、X、Reddit、HN 掃描,目前收錄 1,872 筆。每筆都寫了做了什麼、結果如何(包含失敗)、要注意什麼,並附一段可以直接複製的 prompt。依 28 個 agent、11 個主題、數十個具體工作分類,Claude Code 以 256 筆居冠。適合找 agent 能做什麼的靈感,但很多筆來源只有一則貼文,沒有驗證 |
