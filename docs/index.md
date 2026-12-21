@@ -3,7 +3,7 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">284</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">285</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
   <div class="stat"><div class="stat-num">2026-12-21</div><div class="stat-label">最近更新</div></div>
 </div>
@@ -96,7 +96,7 @@
 
     ---
 
-    9 篇筆記
+    10 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/awesome-lists.md)
 
@@ -133,6 +133,14 @@
     `2026-12-21` Use of Muse 是 Tyler Blake 經營的 Meta Muse 真實使用案例社群目錄(317 筆、14 分類,與 Meta 無關),guides 區有 57 篇繁中指南,每篇固定用目錄裡 7 個真實故事加可複製 prompt 教一件事:省錢、旅遊、收件匣、小生意、定價、安全,還有跟 ChatGPT/Claude/Gemini/Perplexity 的對決。跟 shipwithmuse 比,這裡只收個人 agent 的生活/工作案例,沒有 Glimmer 本地模型、benchmark 與開發者生態;案例一樣是單一貼文自述、未獨立驗證
 
     [:octicons-arrow-right-24: 閱讀筆記](useofmuse.md)
+
+-   :material-lightbulb-on-outline:{{ .lg .middle }} **Museable(musecase.dev)**
+
+    ---
+
+    `2026-12-21` Museable(musecase.dev)是獨立經營的 Meta Muse 使用案例畫廊,2026-12-21 首頁標示 1,227 筆真實案例(llms.txt 寫 1,330 筆貼文),18 個生活化分類:省錢、旅遊、理財、家庭、健身、藝術、電影、迷因等,另有約百個 connectors 目錄、瀏覽量排行榜與架構部落格。跟 shipwithmuse 比少了 Glimmer 本地模型與 benchmark,跟 Use of Muse 比規模大得多但沒有 guides 與繁中版;案例一樣是單一貼文自述、未獨立驗證,卡片流混贊助與廣告
+
+    [:octicons-arrow-right-24: 閱讀筆記](musecase.md)
 
 -   :material-account-network-outline:{{ .lg .middle }} **RiiCH（LINE ＋ AI 人脈助理）**
 
@@ -245,14 +253,6 @@
     `2026-11-27` Android 防詐訊息管家：攔所有 App 的通知預覽（不觸發已讀）→ 情報預查 + 多 Provider AI 判詐騙，附 Windows 桌面端區網同步
 
     [:octicons-arrow-right-24: 閱讀筆記](phantomcheck.md)
-
--   :material-notebook-outline:{{ .lg .middle }} **OpenAI Cookbook**
-
-    ---
-
-    `2026-11-23` OpenAI 官方 77K stars 的 API 食譜庫：325 篇條目有 204 篇已封存，真正值得看的是 2026 新增的 Agents API 應用與 11 家 sandbox 整合，加上一份 registry.yaml 驅動整個網站的出版流程
-
-    [:octicons-arrow-right-24: 閱讀筆記](openai-cookbook.md)
 
 </div>
 

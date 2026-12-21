@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | 2026-12-21 | 資源彙整 / Awesome List | [shipwithmuse(Meta Muse 使用案例)](shipwithmuse.md) |
 | 2026-12-21 | 資源彙整 / Awesome List | [Use of Muse(Meta Muse 指南)](useofmuse.md) |
+| 2026-12-21 | 資源彙整 / Awesome List | [Museable(musecase.dev)](musecase.md) |
 | 2026-12-18 | AI 應用 | [RiiCH（LINE ＋ AI 人脈助理）](riich.md) |
 | 2026-12-14 | 量化交易 | [NautilusTrader](nautilus-trader.md) |
 | 2026-12-09 | 量化交易 | [Blave Agent（資安審查）](blave-agent.md) |
@@ -303,6 +304,8 @@
   shipwithmuse 是 Mohith Kumar 整理的 Meta Muse 使用案例目錄,2026-12-21 收錄 1,249 筆,每筆附原始貼文/repo/影片連結。最大類是生活跑腿(259 筆):議價帳單、退費、訂閱稽核、訂票;其次是本地開源模型 Glimmer(200)、寫程式與開發工具(192)、benchmark 與研究(146)。案例多為單一貼文自述、未獨立驗證,適合找靈感與看 Muse 能做什麼,不適合當成效證據
 - `2026-12-21` [Use of Muse(Meta Muse 指南)](useofmuse.md)  
   Use of Muse 是 Tyler Blake 經營的 Meta Muse 真實使用案例社群目錄(317 筆、14 分類,與 Meta 無關),guides 區有 57 篇繁中指南,每篇固定用目錄裡 7 個真實故事加可複製 prompt 教一件事:省錢、旅遊、收件匣、小生意、定價、安全,還有跟 ChatGPT/Claude/Gemini/Perplexity 的對決。跟 shipwithmuse 比,這裡只收個人 agent 的生活/工作案例,沒有 Glimmer 本地模型、benchmark 與開發者生態;案例一樣是單一貼文自述、未獨立驗證
+- `2026-12-21` [Museable(musecase.dev)](musecase.md)  
+  Museable(musecase.dev)是獨立經營的 Meta Muse 使用案例畫廊,2026-12-21 首頁標示 1,227 筆真實案例(llms.txt 寫 1,330 筆貼文),18 個生活化分類:省錢、旅遊、理財、家庭、健身、藝術、電影、迷因等,另有約百個 connectors 目錄、瀏覽量排行榜與架構部落格。跟 shipwithmuse 比少了 Glimmer 本地模型與 benchmark,跟 Use of Muse 比規模大得多但沒有 guides 與繁中版;案例一樣是單一貼文自述、未獨立驗證,卡片流混贊助與廣告
 - `2026-12-18` [RiiCH（LINE ＋ AI 人脈助理）](riich.md)  
   台灣「人脈數據」出的 Electron 桌面 App：用 linejs 偽裝 Android 副裝置接個人 LINE，開本機 MCP 給你的 Claude Code／Claude 桌面版／Codex 建人脈檔案、列待回、代發訊息；「商機時報」借 LINE 的 X25519 E2EE 金鑰做好友間加密配對。閉源、Mac 未簽章，已拆包讀原始碼確認
 - `2026-12-14` [NautilusTrader](nautilus-trader.md)  
@@ -952,7 +955,7 @@
 
 ### 資源彙整 / Awesome List
 
-[Agent Use Cases(agentusecases.ai)](agentusecases.md)、[Agent Use Cases 全目錄（1872 筆）](agentusecases-catalog.md)、[shipwithmuse(Meta Muse 使用案例)](shipwithmuse.md)、[Use of Muse(Meta Muse 指南)](useofmuse.md)、[投行免費研究報告來源](bank-research-free-sources.md)、[遠距工作 / 接案平台整理](remote-work-platforms.md)、[awesome-data](awesome-data.md)、[Awesome Free Apps](awesome-free-apps.md)、[Awesome OpenClaw Skills](awesome-openclaw-skills.md)
+[Agent Use Cases(agentusecases.ai)](agentusecases.md)、[Agent Use Cases 全目錄（1872 筆）](agentusecases-catalog.md)、[shipwithmuse(Meta Muse 使用案例)](shipwithmuse.md)、[Use of Muse(Meta Muse 指南)](useofmuse.md)、[Museable(musecase.dev)](musecase.md)、[投行免費研究報告來源](bank-research-free-sources.md)、[遠距工作 / 接案平台整理](remote-work-platforms.md)、[awesome-data](awesome-data.md)、[Awesome Free Apps](awesome-free-apps.md)、[Awesome OpenClaw Skills](awesome-openclaw-skills.md)
 
 ### 學習資源
 
