@@ -3,7 +3,7 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">285</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">287</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
   <div class="stat"><div class="stat-num">2026-12-21</div><div class="stat-label">最近更新</div></div>
 </div>
@@ -56,7 +56,7 @@
 
     ---
 
-    31 篇筆記
+    33 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/ai-apps.md)
 
@@ -118,14 +118,6 @@
 
 <div class="grid cards" markdown>
 
--   :material-lightbulb-on-outline:{{ .lg .middle }} **shipwithmuse(Meta Muse 使用案例)**
-
-    ---
-
-    `2026-12-21` shipwithmuse 是 Mohith Kumar 整理的 Meta Muse 使用案例目錄,2026-12-21 收錄 1,249 筆,每筆附原始貼文/repo/影片連結。最大類是生活跑腿(259 筆):議價帳單、退費、訂閱稽核、訂票;其次是本地開源模型 Glimmer(200)、寫程式與開發工具(192)、benchmark 與研究(146)。案例多為單一貼文自述、未獨立驗證,適合找靈感與看 Muse 能做什麼,不適合當成效證據
-
-    [:octicons-arrow-right-24: 閱讀筆記](shipwithmuse.md)
-
 -   :material-lightbulb-on-outline:{{ .lg .middle }} **Use of Muse(Meta Muse 指南)**
 
     ---
@@ -134,6 +126,22 @@
 
     [:octicons-arrow-right-24: 閱讀筆記](useofmuse.md)
 
+-   :material-hub-outline:{{ .lg .middle }} **Studio Apps Connector Hub**
+
+    ---
+
+    `2026-12-21` 一個 Cloudflare Worker 用網域分流掛七個印度向的 Meta Muse connector（GST、退款追蹤、收款催帳、求職、考試、帳單），大部分回寫死的 demo 資料。架構和「Muse 讀 Gmail、自家 API 只負責解析」的分工可以參考；但驗證用公開的 demo token、使用者身分直接信 header，線上的訂單資料任何人都能讀寫
+
+    [:octicons-arrow-right-24: 閱讀筆記](studioapps-connector-hub.md)
+
+-   :material-lightbulb-on-outline:{{ .lg .middle }} **shipwithmuse(Meta Muse 使用案例)**
+
+    ---
+
+    `2026-12-21` shipwithmuse 是 Mohith Kumar 整理的 Meta Muse 使用案例目錄,2026-12-21 收錄 1,249 筆,每筆附原始貼文/repo/影片連結。最大類是生活跑腿(259 筆):議價帳單、退費、訂閱稽核、訂票;其次是本地開源模型 Glimmer(200)、寫程式與開發工具(192)、benchmark 與研究(146)。案例多為單一貼文自述、未獨立驗證,適合找靈感與看 Muse 能做什麼,不適合當成效證據
+
+    [:octicons-arrow-right-24: 閱讀筆記](shipwithmuse.md)
+
 -   :material-lightbulb-on-outline:{{ .lg .middle }} **Museable(musecase.dev)**
 
     ---
@@ -141,6 +149,14 @@
     `2026-12-21` Museable(musecase.dev)是獨立經營的 Meta Muse 使用案例畫廊,2026-12-21 首頁標示 1,227 筆真實案例(llms.txt 寫 1,330 筆貼文),18 個生活化分類:省錢、旅遊、理財、家庭、健身、藝術、電影、迷因等,另有約百個 connectors 目錄、瀏覽量排行榜與架構部落格。跟 shipwithmuse 比少了 Glimmer 本地模型與 benchmark,跟 Use of Muse 比規模大得多但沒有 guides 與繁中版;案例一樣是單一貼文自述、未獨立驗證,卡片流混贊助與廣告
 
     [:octicons-arrow-right-24: 閱讀筆記](musecase.md)
+
+-   :material-wrench-outline:{{ .lg .middle }} **Muse Trades**
+
+    ---
+
+    `2026-12-21` 給 Meta Muse 用的 HVAC／水電報價預約 API：報價區間、鎖時段 15 分鐘、收訂金、成立預約，一千行 Next.js。最值得抄的是 llms.txt 那份給 agent 的操作守則；但資料全放記憶體、時區用 UTC、店家後台沒驗證，旗艦案例「冷氣壞了」還會讓預約不佔時段，可以被重複訂走
+
+    [:octicons-arrow-right-24: 閱讀筆記](muse-trades.md)
 
 -   :material-account-network-outline:{{ .lg .middle }} **RiiCH（LINE ＋ AI 人脈助理）**
 
@@ -158,53 +174,13 @@
 
     [:octicons-arrow-right-24: 閱讀筆記](nautilus-trader.md)
 
--   :material-robot-industrial-outline:{{ .lg .middle }} **Blave Agent（資安審查）**
+-   :material-car-outline:{{ .lg .middle }} **Uber：每月評測 100 萬次 Agent Skill 呼叫**
 
     ---
 
-    `2026-12-09` 台灣 Blave 做的開源桌面 app（Apache-2.0）：讓 Claude Code / Codex 把交易想法寫成策略、回測、接 8 家加密貨幣交易所和永豐、群益、統一期貨自動下單。資安設計少見地認真，LLM 金鑰和帳號 token 都走本機轉送不讓 agent 碰到，讀網頁的排程回合沒有 shell；但聊天回合是 bypassPermissions，交易所金鑰明文放在 agent 讀得到的 .env，遙測預設開啟
+    `2026-12-09` Uber 工程部落格：一年內從 1 個 skill 長到 5,300+、單月 100 萬次呼叫，他們怎麼管、怎麼評、怎麼省錢。重點是三層 marketplace、spec 先行、5/80/15 的 eval 組成、70~90% 通過率才健康、ablation 對照、讓 agent 自己回報 papercut，還有一堆真實的省錢數字（Code Mode、便宜模型 subagent、把 polling 移出主 session）
 
-    [:octicons-arrow-right-24: 閱讀筆記](blave-agent.md)
-
--   :material-language-python:{{ .lg .middle }} **J.P. Morgan Python Training**
-
-    ---
-
-    `2026-12-09` 摩根大通給交易員和業務分析師的 Python 入門課，14.5K stars、Apache-2.0：10 本 notebook 從 Jupyter 基礎一路到用 Monte Carlo 算 straddle、拿 Alpha Vantage 財報算 Altman Z'' 信用評等。2026-08 剛翻新到 Python 3.11，但 lockfile 漏了 lxml、missingno，perspective 5.x 也拿掉了 psp，好幾本照著跑會壞
-
-    [:octicons-arrow-right-24: 閱讀筆記](jpmorgan-python-training.md)
-
--   :material-account-tie-outline:{{ .lg .middle }} **靠幫企業導入 AI 年收 450 萬美元（Mixergy 訪談）**
-
-    ---
-
-    `2026-12-09` Mixergy 訪談 GenAIPI 創辦人 Jon Cheney：用「兼職 AI 長」月費 1.5~2 萬美元包企業導入 AI，自稱一年多做到 450 萬美元 ARR；營收全是本人口述、沒有第三方佐證
-
-    [:octicons-arrow-right-24: 閱讀筆記](mixergy-ai-implementation-4-5m.md)
-
--   :material-finance:{{ .lg .middle }} **OpenBB（Open Data Platform）**
-
-    ---
-
-    `2026-12-09` 76K stars 的開源金融資料平台，2026-09 的 V5 把授權從 AGPL 改成 Apache-2.0、改名 Open Data Platform，但同時把 yfinance、FMP 等 16 個 provider 移出 repo。實測 pip install openbb 後 README 第一個範例就 AttributeError；補上 routers 後預設的 Cboe 回 403，TMX 的 AAPL 是加幣 CDR。要拿美股價格得另裝 AGPL 的 openbb-yfinance
-
-    [:octicons-arrow-right-24: 閱讀筆記](openbb.md)
-
--   :material-quadcopter:{{ .lg .middle }} **3D 真實地圖 FPV 運鏡提示詞查證**
-
-    ---
-
-    `2026-12-09` 社群流傳的「3D 真實地圖 → Blender FPV 穿越機 → Colab L4 算圖 → AI 實拍化」一鍵提示詞查證：Blender 參數都合法、Gemini Omni 真的存在，但 pip 的 colab-cli 是裝錯套件（官方是 google-colab-cli）、Veo 不能吃外部影片做 v2v、Blender 4.2 已 EOL、OSM 給的只是建物輪廓加少量高度
-
-    [:octicons-arrow-right-24: 閱讀筆記](osm-blender-fpv-prompt.md)
-
--   :material-briefcase-search-outline:{{ .lg .middle }} **遠距工作 / 接案平台整理**
-
-    ---
-
-    `2026-12-09` 社群流傳的 13 個遠距 / 接案 / AI 外包平台查證：求職者全部免費，抽成從 0%（Toptal、Braintrust）到 20%（Fiverr）；DataAnnotation 只收英語系六國，台灣人基本上進不去
-
-    [:octicons-arrow-right-24: 閱讀筆記](remote-work-platforms.md)
+    [:octicons-arrow-right-24: 閱讀筆記](uber-agent-skills-evals.md)
 
 -   :material-chart-line:{{ .lg .middle }} **Retis Terminal 公開測試版（資安審查）**
 
@@ -214,13 +190,53 @@
 
     [:octicons-arrow-right-24: 閱讀筆記](retis-terminal.md)
 
--   :material-car-outline:{{ .lg .middle }} **Uber：每月評測 100 萬次 Agent Skill 呼叫**
+-   :material-briefcase-search-outline:{{ .lg .middle }} **遠距工作 / 接案平台整理**
 
     ---
 
-    `2026-12-09` Uber 工程部落格：一年內從 1 個 skill 長到 5,300+、單月 100 萬次呼叫，他們怎麼管、怎麼評、怎麼省錢。重點是三層 marketplace、spec 先行、5/80/15 的 eval 組成、70~90% 通過率才健康、ablation 對照、讓 agent 自己回報 papercut，還有一堆真實的省錢數字（Code Mode、便宜模型 subagent、把 polling 移出主 session）
+    `2026-12-09` 社群流傳的 13 個遠距 / 接案 / AI 外包平台查證：求職者全部免費，抽成從 0%（Toptal、Braintrust）到 20%（Fiverr）；DataAnnotation 只收英語系六國，台灣人基本上進不去
 
-    [:octicons-arrow-right-24: 閱讀筆記](uber-agent-skills-evals.md)
+    [:octicons-arrow-right-24: 閱讀筆記](remote-work-platforms.md)
+
+-   :material-quadcopter:{{ .lg .middle }} **3D 真實地圖 FPV 運鏡提示詞查證**
+
+    ---
+
+    `2026-12-09` 社群流傳的「3D 真實地圖 → Blender FPV 穿越機 → Colab L4 算圖 → AI 實拍化」一鍵提示詞查證：Blender 參數都合法、Gemini Omni 真的存在，但 pip 的 colab-cli 是裝錯套件（官方是 google-colab-cli）、Veo 不能吃外部影片做 v2v、Blender 4.2 已 EOL、OSM 給的只是建物輪廓加少量高度
+
+    [:octicons-arrow-right-24: 閱讀筆記](osm-blender-fpv-prompt.md)
+
+-   :material-finance:{{ .lg .middle }} **OpenBB（Open Data Platform）**
+
+    ---
+
+    `2026-12-09` 76K stars 的開源金融資料平台，2026-09 的 V5 把授權從 AGPL 改成 Apache-2.0、改名 Open Data Platform，但同時把 yfinance、FMP 等 16 個 provider 移出 repo。實測 pip install openbb 後 README 第一個範例就 AttributeError；補上 routers 後預設的 Cboe 回 403，TMX 的 AAPL 是加幣 CDR。要拿美股價格得另裝 AGPL 的 openbb-yfinance
+
+    [:octicons-arrow-right-24: 閱讀筆記](openbb.md)
+
+-   :material-account-tie-outline:{{ .lg .middle }} **靠幫企業導入 AI 年收 450 萬美元（Mixergy 訪談）**
+
+    ---
+
+    `2026-12-09` Mixergy 訪談 GenAIPI 創辦人 Jon Cheney：用「兼職 AI 長」月費 1.5~2 萬美元包企業導入 AI，自稱一年多做到 450 萬美元 ARR；營收全是本人口述、沒有第三方佐證
+
+    [:octicons-arrow-right-24: 閱讀筆記](mixergy-ai-implementation-4-5m.md)
+
+-   :material-language-python:{{ .lg .middle }} **J.P. Morgan Python Training**
+
+    ---
+
+    `2026-12-09` 摩根大通給交易員和業務分析師的 Python 入門課，14.5K stars、Apache-2.0：10 本 notebook 從 Jupyter 基礎一路到用 Monte Carlo 算 straddle、拿 Alpha Vantage 財報算 Altman Z'' 信用評等。2026-08 剛翻新到 Python 3.11，但 lockfile 漏了 lxml、missingno，perspective 5.x 也拿掉了 psp，好幾本照著跑會壞
+
+    [:octicons-arrow-right-24: 閱讀筆記](jpmorgan-python-training.md)
+
+-   :material-robot-industrial-outline:{{ .lg .middle }} **Blave Agent（資安審查）**
+
+    ---
+
+    `2026-12-09` 台灣 Blave 做的開源桌面 app（Apache-2.0）：讓 Claude Code / Codex 把交易想法寫成策略、回測、接 8 家加密貨幣交易所和永豐、群益、統一期貨自動下單。資安設計少見地認真，LLM 金鑰和帳號 token 都走本機轉送不讓 agent 碰到，讀網頁的排程回合沒有 shell；但聊天回合是 bypassPermissions，交易所金鑰明文放在 agent 讀得到的 .env，遙測預設開啟
+
+    [:octicons-arrow-right-24: 閱讀筆記](blave-agent.md)
 
 -   :material-filmstrip:{{ .lg .middle }} **Editkin**
 
@@ -229,22 +245,6 @@
     `2026-12-04` 本機優先的 AI 影片剪輯器：EditGraph 單一真相 + 結構化指令，讓 Claude Code / Codex 透過 MCP 剪片；GPL 原始碼凍結在 0.15，0.16 起改免費閉源
 
     [:octicons-arrow-right-24: 閱讀筆記](editkin.md)
-
--   :material-bank-outline:{{ .lg .middle }} **投行免費研究報告來源**
-
-    ---
-
-    `2026-11-27` 16 家投行 / 研究機構的公開研究頁實測：免費的是展望、專題、podcast，個股與完整賣方報告全部要客戶登入；附每家值得追的系列與一家自薦的 Substack
-
-    [:octicons-arrow-right-24: 閱讀筆記](bank-research-free-sources.md)
-
--   :material-message-reply-text-outline:{{ .lg .middle }} **LINE AI 回覆（LineAiReply）**
-
-    ---
-
-    `2026-11-27` 免 root 的 Android App：攔 LINE 通知 → 丟給 Gemini/OpenAI 擬回覆 → 用通知的 RemoteInput 直接代回，不用開 LINE
-
-    [:octicons-arrow-right-24: 閱讀筆記](line-ai-reply.md)
 
 -   :material-shield-search:{{ .lg .middle }} **幻訊 PhantomCheck**
 
