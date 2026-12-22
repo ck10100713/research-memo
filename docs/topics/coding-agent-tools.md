@@ -1,9 +1,10 @@
 # Coding Agent 工具
 
-本分類收錄 90 篇研究筆記。
+本分類收錄 91 篇研究筆記。
 
 | 日期 | 筆記 | 摘要 |
 | --- | --- | --- |
+| 2026-12-22 | [ego lite](../ego-lite.md) | 29K stars 的 agent 專用瀏覽器：一個 Chromium 分出很多 Space，agent 在背景開自己的分頁、用你真的登入狀態做事，你照常上網不被搶滑鼠。agent 不下指令列命令，而是一次寫一段 JS 跑完多步驟。開源的只有連接層和 skill，瀏覽器本體閉源；macOS 安裝腳本不驗簽章還拔掉 quarantine，使用說明也沒提防範網頁裡的 prompt injection |
 | 2026-12-09 | [Uber：每月評測 100 萬次 Agent Skill 呼叫](../uber-agent-skills-evals.md) | Uber 工程部落格：一年內從 1 個 skill 長到 5,300+、單月 100 萬次呼叫，他們怎麼管、怎麼評、怎麼省錢。重點是三層 marketplace、spec 先行、5/80/15 的 eval 組成、70~90% 通過率才健康、ablation 對照、讓 agent 自己回報 papercut，還有一堆真實的省錢數字（Code Mode、便宜模型 subagent、把 polling 移出主 session） |
 | 2026-11-16 | [Herdr](../herdr.md) | 給 coding agent 用的 tmux：Rust 單一執行檔的終端多工器，能判斷每個 pane 裡的 agent 是 working、blocked 還是 idle，並讓 agent 透過 CLI / socket API 互相派工，8 個月 51k stars |
 | 2026-11-12 | [Modern Web Guidance（GoogleChrome/modern-web-guidance）](../modern-web-guidance.md) | Chrome 團隊（加上 Edge、Firefox、MDN）出的 coding agent skill：agent 寫前端前先用本機 CLI 搜 209 篇現代 Web 指南，拿到 dialog、popover、anchor positioning 這類原生寫法和 Baseline 相容資料，避免它照訓練資料寫舊式 JS；官方 eval 說能把通過率從五成多拉到八、九成 |

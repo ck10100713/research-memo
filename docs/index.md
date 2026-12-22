@@ -3,9 +3,9 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">287</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">288</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
-  <div class="stat"><div class="stat-num">2026-12-21</div><div class="stat-label">最近更新</div></div>
+  <div class="stat"><div class="stat-num">2026-12-22</div><div class="stat-label">最近更新</div></div>
 </div>
 
 ## 分類導覽
@@ -24,7 +24,7 @@
 
     ---
 
-    90 篇筆記
+    91 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/coding-agent-tools.md)
 
@@ -118,13 +118,13 @@
 
 <div class="grid cards" markdown>
 
--   :material-lightbulb-on-outline:{{ .lg .middle }} **Use of Muse(Meta Muse 指南)**
+-   :material-web:{{ .lg .middle }} **ego lite**
 
     ---
 
-    `2026-12-21` Use of Muse 是 Tyler Blake 經營的 Meta Muse 真實使用案例社群目錄(317 筆、14 分類,與 Meta 無關),guides 區有 57 篇繁中指南,每篇固定用目錄裡 7 個真實故事加可複製 prompt 教一件事:省錢、旅遊、收件匣、小生意、定價、安全,還有跟 ChatGPT/Claude/Gemini/Perplexity 的對決。跟 shipwithmuse 比,這裡只收個人 agent 的生活/工作案例,沒有 Glimmer 本地模型、benchmark 與開發者生態;案例一樣是單一貼文自述、未獨立驗證
+    `2026-12-22` 29K stars 的 agent 專用瀏覽器：一個 Chromium 分出很多 Space，agent 在背景開自己的分頁、用你真的登入狀態做事，你照常上網不被搶滑鼠。agent 不下指令列命令，而是一次寫一段 JS 跑完多步驟。開源的只有連接層和 skill，瀏覽器本體閉源；macOS 安裝腳本不驗簽章還拔掉 quarantine，使用說明也沒提防範網頁裡的 prompt injection
 
-    [:octicons-arrow-right-24: 閱讀筆記](useofmuse.md)
+    [:octicons-arrow-right-24: 閱讀筆記](ego-lite.md)
 
 -   :material-hub-outline:{{ .lg .middle }} **Studio Apps Connector Hub**
 
@@ -134,13 +134,21 @@
 
     [:octicons-arrow-right-24: 閱讀筆記](studioapps-connector-hub.md)
 
--   :material-lightbulb-on-outline:{{ .lg .middle }} **shipwithmuse(Meta Muse 使用案例)**
+-   :material-lightbulb-on-outline:{{ .lg .middle }} **Use of Muse(Meta Muse 指南)**
 
     ---
 
-    `2026-12-21` shipwithmuse 是 Mohith Kumar 整理的 Meta Muse 使用案例目錄,2026-12-21 收錄 1,249 筆,每筆附原始貼文/repo/影片連結。最大類是生活跑腿(259 筆):議價帳單、退費、訂閱稽核、訂票;其次是本地開源模型 Glimmer(200)、寫程式與開發工具(192)、benchmark 與研究(146)。案例多為單一貼文自述、未獨立驗證,適合找靈感與看 Muse 能做什麼,不適合當成效證據
+    `2026-12-21` Use of Muse 是 Tyler Blake 經營的 Meta Muse 真實使用案例社群目錄(317 筆、14 分類,與 Meta 無關),guides 區有 57 篇繁中指南,每篇固定用目錄裡 7 個真實故事加可複製 prompt 教一件事:省錢、旅遊、收件匣、小生意、定價、安全,還有跟 ChatGPT/Claude/Gemini/Perplexity 的對決。跟 shipwithmuse 比,這裡只收個人 agent 的生活/工作案例,沒有 Glimmer 本地模型、benchmark 與開發者生態;案例一樣是單一貼文自述、未獨立驗證
 
-    [:octicons-arrow-right-24: 閱讀筆記](shipwithmuse.md)
+    [:octicons-arrow-right-24: 閱讀筆記](useofmuse.md)
+
+-   :material-wrench-outline:{{ .lg .middle }} **Muse Trades**
+
+    ---
+
+    `2026-12-21` 給 Meta Muse 用的 HVAC／水電報價預約 API：報價區間、鎖時段 15 分鐘、收訂金、成立預約，一千行 Next.js。最值得抄的是 llms.txt 那份給 agent 的操作守則；但資料全放記憶體、時區用 UTC、店家後台沒驗證，旗艦案例「冷氣壞了」還會讓預約不佔時段，可以被重複訂走
+
+    [:octicons-arrow-right-24: 閱讀筆記](muse-trades.md)
 
 -   :material-lightbulb-on-outline:{{ .lg .middle }} **Museable(musecase.dev)**
 
@@ -150,13 +158,13 @@
 
     [:octicons-arrow-right-24: 閱讀筆記](musecase.md)
 
--   :material-wrench-outline:{{ .lg .middle }} **Muse Trades**
+-   :material-lightbulb-on-outline:{{ .lg .middle }} **shipwithmuse(Meta Muse 使用案例)**
 
     ---
 
-    `2026-12-21` 給 Meta Muse 用的 HVAC／水電報價預約 API：報價區間、鎖時段 15 分鐘、收訂金、成立預約，一千行 Next.js。最值得抄的是 llms.txt 那份給 agent 的操作守則；但資料全放記憶體、時區用 UTC、店家後台沒驗證，旗艦案例「冷氣壞了」還會讓預約不佔時段，可以被重複訂走
+    `2026-12-21` shipwithmuse 是 Mohith Kumar 整理的 Meta Muse 使用案例目錄,2026-12-21 收錄 1,249 筆,每筆附原始貼文/repo/影片連結。最大類是生活跑腿(259 筆):議價帳單、退費、訂閱稽核、訂票;其次是本地開源模型 Glimmer(200)、寫程式與開發工具(192)、benchmark 與研究(146)。案例多為單一貼文自述、未獨立驗證,適合找靈感與看 Muse 能做什麼,不適合當成效證據
 
-    [:octicons-arrow-right-24: 閱讀筆記](muse-trades.md)
+    [:octicons-arrow-right-24: 閱讀筆記](shipwithmuse.md)
 
 -   :material-account-network-outline:{{ .lg .middle }} **RiiCH（LINE ＋ AI 人脈助理）**
 
@@ -174,37 +182,13 @@
 
     [:octicons-arrow-right-24: 閱讀筆記](nautilus-trader.md)
 
--   :material-car-outline:{{ .lg .middle }} **Uber：每月評測 100 萬次 Agent Skill 呼叫**
+-   :material-robot-industrial-outline:{{ .lg .middle }} **Blave Agent（資安審查）**
 
     ---
 
-    `2026-12-09` Uber 工程部落格：一年內從 1 個 skill 長到 5,300+、單月 100 萬次呼叫，他們怎麼管、怎麼評、怎麼省錢。重點是三層 marketplace、spec 先行、5/80/15 的 eval 組成、70~90% 通過率才健康、ablation 對照、讓 agent 自己回報 papercut，還有一堆真實的省錢數字（Code Mode、便宜模型 subagent、把 polling 移出主 session）
+    `2026-12-09` 台灣 Blave 做的開源桌面 app（Apache-2.0）：讓 Claude Code / Codex 把交易想法寫成策略、回測、接 8 家加密貨幣交易所和永豐、群益、統一期貨自動下單。資安設計少見地認真，LLM 金鑰和帳號 token 都走本機轉送不讓 agent 碰到，讀網頁的排程回合沒有 shell；但聊天回合是 bypassPermissions，交易所金鑰明文放在 agent 讀得到的 .env，遙測預設開啟
 
-    [:octicons-arrow-right-24: 閱讀筆記](uber-agent-skills-evals.md)
-
--   :material-chart-line:{{ .lg .middle }} **Retis Terminal 公開測試版（資安審查）**
-
-    ---
-
-    `2026-12-09` 新加坡 Retis AI 的本機投研終端（配對交易、回測、模擬交易、MCP 給 AI 操作）資安審查：原始碼沒找到惡意指令，會裝登入自動啟動項、Mac 關掉 library validation、元件從 PyPI 裝套件但有 hash 鎖
-
-    [:octicons-arrow-right-24: 閱讀筆記](retis-terminal.md)
-
--   :material-briefcase-search-outline:{{ .lg .middle }} **遠距工作 / 接案平台整理**
-
-    ---
-
-    `2026-12-09` 社群流傳的 13 個遠距 / 接案 / AI 外包平台查證：求職者全部免費，抽成從 0%（Toptal、Braintrust）到 20%（Fiverr）；DataAnnotation 只收英語系六國，台灣人基本上進不去
-
-    [:octicons-arrow-right-24: 閱讀筆記](remote-work-platforms.md)
-
--   :material-quadcopter:{{ .lg .middle }} **3D 真實地圖 FPV 運鏡提示詞查證**
-
-    ---
-
-    `2026-12-09` 社群流傳的「3D 真實地圖 → Blender FPV 穿越機 → Colab L4 算圖 → AI 實拍化」一鍵提示詞查證：Blender 參數都合法、Gemini Omni 真的存在，但 pip 的 colab-cli 是裝錯套件（官方是 google-colab-cli）、Veo 不能吃外部影片做 v2v、Blender 4.2 已 EOL、OSM 給的只是建物輪廓加少量高度
-
-    [:octicons-arrow-right-24: 閱讀筆記](osm-blender-fpv-prompt.md)
+    [:octicons-arrow-right-24: 閱讀筆記](blave-agent.md)
 
 -   :material-finance:{{ .lg .middle }} **OpenBB（Open Data Platform）**
 
@@ -213,6 +197,14 @@
     `2026-12-09` 76K stars 的開源金融資料平台，2026-09 的 V5 把授權從 AGPL 改成 Apache-2.0、改名 Open Data Platform，但同時把 yfinance、FMP 等 16 個 provider 移出 repo。實測 pip install openbb 後 README 第一個範例就 AttributeError；補上 routers 後預設的 Cboe 回 403，TMX 的 AAPL 是加幣 CDR。要拿美股價格得另裝 AGPL 的 openbb-yfinance
 
     [:octicons-arrow-right-24: 閱讀筆記](openbb.md)
+
+-   :material-quadcopter:{{ .lg .middle }} **3D 真實地圖 FPV 運鏡提示詞查證**
+
+    ---
+
+    `2026-12-09` 社群流傳的「3D 真實地圖 → Blender FPV 穿越機 → Colab L4 算圖 → AI 實拍化」一鍵提示詞查證：Blender 參數都合法、Gemini Omni 真的存在，但 pip 的 colab-cli 是裝錯套件（官方是 google-colab-cli）、Veo 不能吃外部影片做 v2v、Blender 4.2 已 EOL、OSM 給的只是建物輪廓加少量高度
+
+    [:octicons-arrow-right-24: 閱讀筆記](osm-blender-fpv-prompt.md)
 
 -   :material-account-tie-outline:{{ .lg .middle }} **靠幫企業導入 AI 年收 450 萬美元（Mixergy 訪談）**
 
@@ -230,13 +222,29 @@
 
     [:octicons-arrow-right-24: 閱讀筆記](jpmorgan-python-training.md)
 
--   :material-robot-industrial-outline:{{ .lg .middle }} **Blave Agent（資安審查）**
+-   :material-chart-line:{{ .lg .middle }} **Retis Terminal 公開測試版（資安審查）**
 
     ---
 
-    `2026-12-09` 台灣 Blave 做的開源桌面 app（Apache-2.0）：讓 Claude Code / Codex 把交易想法寫成策略、回測、接 8 家加密貨幣交易所和永豐、群益、統一期貨自動下單。資安設計少見地認真，LLM 金鑰和帳號 token 都走本機轉送不讓 agent 碰到，讀網頁的排程回合沒有 shell；但聊天回合是 bypassPermissions，交易所金鑰明文放在 agent 讀得到的 .env，遙測預設開啟
+    `2026-12-09` 新加坡 Retis AI 的本機投研終端（配對交易、回測、模擬交易、MCP 給 AI 操作）資安審查：原始碼沒找到惡意指令，會裝登入自動啟動項、Mac 關掉 library validation、元件從 PyPI 裝套件但有 hash 鎖
 
-    [:octicons-arrow-right-24: 閱讀筆記](blave-agent.md)
+    [:octicons-arrow-right-24: 閱讀筆記](retis-terminal.md)
+
+-   :material-car-outline:{{ .lg .middle }} **Uber：每月評測 100 萬次 Agent Skill 呼叫**
+
+    ---
+
+    `2026-12-09` Uber 工程部落格：一年內從 1 個 skill 長到 5,300+、單月 100 萬次呼叫，他們怎麼管、怎麼評、怎麼省錢。重點是三層 marketplace、spec 先行、5/80/15 的 eval 組成、70~90% 通過率才健康、ablation 對照、讓 agent 自己回報 papercut，還有一堆真實的省錢數字（Code Mode、便宜模型 subagent、把 polling 移出主 session）
+
+    [:octicons-arrow-right-24: 閱讀筆記](uber-agent-skills-evals.md)
+
+-   :material-briefcase-search-outline:{{ .lg .middle }} **遠距工作 / 接案平台整理**
+
+    ---
+
+    `2026-12-09` 社群流傳的 13 個遠距 / 接案 / AI 外包平台查證：求職者全部免費，抽成從 0%（Toptal、Braintrust）到 20%（Fiverr）；DataAnnotation 只收英語系六國，台灣人基本上進不去
+
+    [:octicons-arrow-right-24: 閱讀筆記](remote-work-platforms.md)
 
 -   :material-filmstrip:{{ .lg .middle }} **Editkin**
 
@@ -245,14 +253,6 @@
     `2026-12-04` 本機優先的 AI 影片剪輯器：EditGraph 單一真相 + 結構化指令，讓 Claude Code / Codex 透過 MCP 剪片；GPL 原始碼凍結在 0.15，0.16 起改免費閉源
 
     [:octicons-arrow-right-24: 閱讀筆記](editkin.md)
-
--   :material-shield-search:{{ .lg .middle }} **幻訊 PhantomCheck**
-
-    ---
-
-    `2026-11-27` Android 防詐訊息管家：攔所有 App 的通知預覽（不觸發已讀）→ 情報預查 + 多 Provider AI 判詐騙，附 Windows 桌面端區網同步
-
-    [:octicons-arrow-right-24: 閱讀筆記](phantomcheck.md)
 
 </div>
 

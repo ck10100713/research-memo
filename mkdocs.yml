@@ -150,6 +150,7 @@ nav:
       - ub-mode（Uncle Bob 精簡版 + 品質閘門）: ub-mode.md
       - Asgard Skills: asgard-skills.md
       - Difftastic: difftastic.md
+      - ego lite（agent 共用的瀏覽器）: ego-lite.md
       - Claude HUD: claude-hud.md
       - cc-statusline: cc-statusline.md
       - cc-to-antigravity-cli-bridge: cc-to-antigravity-cli-bridge.md
