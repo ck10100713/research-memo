@@ -129,7 +129,7 @@ Codex 和 Grok 這兩條圖片路由防護很完整：Codex 用唯讀 sandbox，
 
 Antigravity 沒有這種開關，是用 `accept-edits` 模式啟動，靠 prompt 要求它只畫圖，再監看事件，發現用了別的工具就中止。這屬於事後攔截，防護比較弱。
 
-掃過 `skills/` 和 `tools/` 裡寫死的網址和 telemetry 關鍵字，沒看到回傳使用資料的跡象。這只是關鍵字掃描，不算完整資安審查。
+掃過 `skills/` 和 `tools/` 裡寫死的網址和 telemetry 關鍵字，沒看到回傳使用資料的跡象。後來做的資安審查結果是 🟡，細節見[收錄頁](skill-agent-sprite-forge.md)。
 
 ### 4. 工具看不出畫得對不對
 
@@ -161,6 +161,7 @@ HD-2D 戰鬥、橫向卷軸都是單一 HTML，不是 Godot 或 Unity 專案，�
 
 ### 與其他筆記的關聯
 
+- [Agent Sprite Forge skill 收錄頁](skill-agent-sprite-forge.md)：五份 SKILL.md 的全文翻譯、原文和資安審查結果。
 - [Claude Code Game Studios](claude-code-game-studios.md)：管遊戲開發的流程和分工，這個補的是美術素材，兩者可以搭配。
 - [napali](napali.md)：完全用程式碼畫、不用任何圖片，和這裡把 `codeart2d` 當最後手段剛好相反。
 - [storytold（ArtCraft）](storytold.md)：同樣想控制生成結果，ArtCraft 靠人在場景裡先擺構圖，這裡靠事後量測和修補。

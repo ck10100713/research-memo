@@ -1,6 +1,12 @@
 # Agent Skills
 
-本分類收錄 4 篇研究筆記。
+本分類收錄 5 篇研究筆記。
+
+## 設計
+
+| 日期 | 筆記 | 摘要 |
+| --- | --- | --- |
+| 2026-12-29 | [Agent Sprite Forge（2D 遊戲素材 Skill 組）](../skill-agent-sprite-forge.md) | 一包五個 skill，把一句需求變成 2D 遊戲的角色、動畫、地圖和可玩頁面。圖由 Codex／Grok／Antigravity 或 API 畫，Python 負責去背、對位、檢查和匯出。審查 🟡：沒發現惡意行為，但環境裡有 API key 就會直接付費生圖，預設沒有上限 |
 
 ## 自動化
 

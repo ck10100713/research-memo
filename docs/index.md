@@ -3,7 +3,7 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">289</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">290</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
   <div class="stat"><div class="stat-num">2026-12-29</div><div class="stat-label">最近更新</div></div>
 </div>
@@ -88,7 +88,7 @@
 
     ---
 
-    4 篇筆記
+    5 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/agent-skills.md)
 
@@ -125,6 +125,14 @@
     `2026-12-29` 11K stars 的 2D 遊戲素材 skill 組：一句話做出角色、動作、地圖，甚至瀏覽器能玩的小遊戲。圖交給 Codex／Grok／Antigravity 或 API 畫，去背、對齊像素格、鎖色盤、抓滑步這些用確定性的 Python 處理。Claude Code 只能當導演，要另外配一個會畫圖的；環境裡有 API key 就會直接花錢不再問，預設也沒有上限
 
     [:octicons-arrow-right-24: 閱讀筆記](agent-sprite-forge.md)
+
+-   :material-sword-cross:{{ .lg .middle }} **Agent Sprite Forge（2D 遊戲素材 Skill 組）**
+
+    ---
+
+    `2026-12-29` 一包五個 skill，把一句需求變成 2D 遊戲的角色、動畫、地圖和可玩頁面。圖由 Codex／Grok／Antigravity 或 API 畫，Python 負責去背、對位、檢查和匯出。審查 🟡：沒發現惡意行為，但環境裡有 API key 就會直接付費生圖，預設沒有上限
+
+    [:octicons-arrow-right-24: 閱讀筆記](skill-agent-sprite-forge.md)
 
 -   :material-web:{{ .lg .middle }} **ego lite**
 
@@ -245,14 +253,6 @@
     `2026-12-09` Uber 工程部落格：一年內從 1 個 skill 長到 5,300+、單月 100 萬次呼叫，他們怎麼管、怎麼評、怎麼省錢。重點是三層 marketplace、spec 先行、5/80/15 的 eval 組成、70~90% 通過率才健康、ablation 對照、讓 agent 自己回報 papercut，還有一堆真實的省錢數字（Code Mode、便宜模型 subagent、把 polling 移出主 session）
 
     [:octicons-arrow-right-24: 閱讀筆記](uber-agent-skills-evals.md)
-
--   :material-briefcase-search-outline:{{ .lg .middle }} **遠距工作 / 接案平台整理**
-
-    ---
-
-    `2026-12-09` 社群流傳的 13 個遠距 / 接案 / AI 外包平台查證：求職者全部免費，抽成從 0%（Toptal、Braintrust）到 20%（Fiverr）；DataAnnotation 只收英語系六國，台灣人基本上進不去
-
-    [:octicons-arrow-right-24: 閱讀筆記](remote-work-platforms.md)
 
 </div>
 
