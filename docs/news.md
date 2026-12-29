@@ -8,6 +8,7 @@
 
 | 日期 | 類型 | 文章 |
 | --- | --- | --- |
+| 2026-12-29 | AI 創作資源 | [Agent Sprite Forge](agent-sprite-forge.md) |
 | 2026-12-22 | Coding Agent 工具 | [ego lite](ego-lite.md) |
 | 2026-12-21 | AI 應用 | [Studio Apps Connector Hub](studioapps-connector-hub.md) |
 | 2026-12-21 | 資源彙整 / Awesome List | [Use of Muse(Meta Muse 指南)](useofmuse.md) |
@@ -303,6 +304,8 @@
 
 #### 12 月
 
+- `2026-12-29` [Agent Sprite Forge](agent-sprite-forge.md)  
+  11K stars 的 2D 遊戲素材 skill 組：一句話做出角色、動作、地圖，甚至瀏覽器能玩的小遊戲。圖交給 Codex／Grok／Antigravity 或 API 畫，去背、對齊像素格、鎖色盤、抓滑步這些用確定性的 Python 處理。Claude Code 只能當導演，要另外配一個會畫圖的；環境裡有 API key 就會直接花錢不再問，預設也沒有上限
 - `2026-12-22` [ego lite](ego-lite.md)  
   29K stars 的 agent 專用瀏覽器：一個 Chromium 分出很多 Space，agent 在背景開自己的分頁、用你真的登入狀態做事，你照常上網不被搶滑鼠。agent 不下指令列命令，而是一次寫一段 JS 跑完多步驟。開源的只有連接層和 skill，瀏覽器本體閉源；macOS 安裝腳本不驗簽章還拔掉 quarantine，使用說明也沒提防範網頁裡的 prompt injection
 - `2026-12-21` [Studio Apps Connector Hub](studioapps-connector-hub.md)  
@@ -940,7 +943,7 @@
 
 ### AI 創作資源
 
-[AI 圖像生成 Prompt Gallery 生態](ai-image-prompt-galleries.md)、[Awesome Design Systems](awesome-design-systems.md)、[Editkin](editkin.md)、[3D 真實地圖 FPV 運鏡提示詞查證](osm-blender-fpv-prompt.md)、[napali](napali.md)、[Open Design](open-design.md)、[storytold(ArtCraft)](storytold.md)、[Uniform Map AI Prompts Database](uniform-map-prompts.md)、[video-autopilot-kit](video-autopilot-kit.md)
+[Agent Sprite Forge](agent-sprite-forge.md)、[AI 圖像生成 Prompt Gallery 生態](ai-image-prompt-galleries.md)、[Awesome Design Systems](awesome-design-systems.md)、[Editkin](editkin.md)、[3D 真實地圖 FPV 運鏡提示詞查證](osm-blender-fpv-prompt.md)、[napali](napali.md)、[Open Design](open-design.md)、[storytold(ArtCraft)](storytold.md)、[Uniform Map AI Prompts Database](uniform-map-prompts.md)、[video-autopilot-kit](video-autopilot-kit.md)
 
 ### AI 應用
 

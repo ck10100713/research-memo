@@ -3,9 +3,9 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">288</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">289</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
-  <div class="stat"><div class="stat-num">2026-12-22</div><div class="stat-label">最近更新</div></div>
+  <div class="stat"><div class="stat-num">2026-12-29</div><div class="stat-label">最近更新</div></div>
 </div>
 
 ## 分類導覽
@@ -48,7 +48,7 @@
 
     ---
 
-    9 篇筆記
+    10 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/ai-creative.md)
 
@@ -117,6 +117,14 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-sword-cross:{{ .lg .middle }} **Agent Sprite Forge**
+
+    ---
+
+    `2026-12-29` 11K stars 的 2D 遊戲素材 skill 組：一句話做出角色、動作、地圖，甚至瀏覽器能玩的小遊戲。圖交給 Codex／Grok／Antigravity 或 API 畫，去背、對齊像素格、鎖色盤、抓滑步這些用確定性的 Python 處理。Claude Code 只能當導演，要另外配一個會畫圖的；環境裡有 API key 就會直接花錢不再問，預設也沒有上限
+
+    [:octicons-arrow-right-24: 閱讀筆記](agent-sprite-forge.md)
 
 -   :material-web:{{ .lg .middle }} **ego lite**
 
@@ -245,14 +253,6 @@
     `2026-12-09` 社群流傳的 13 個遠距 / 接案 / AI 外包平台查證：求職者全部免費，抽成從 0%（Toptal、Braintrust）到 20%（Fiverr）；DataAnnotation 只收英語系六國，台灣人基本上進不去
 
     [:octicons-arrow-right-24: 閱讀筆記](remote-work-platforms.md)
-
--   :material-filmstrip:{{ .lg .middle }} **Editkin**
-
-    ---
-
-    `2026-12-04` 本機優先的 AI 影片剪輯器：EditGraph 單一真相 + 結構化指令，讓 Claude Code / Codex 透過 MCP 剪片；GPL 原始碼凍結在 0.15，0.16 起改免費閉源
-
-    [:octicons-arrow-right-24: 閱讀筆記](editkin.md)
 
 </div>
 

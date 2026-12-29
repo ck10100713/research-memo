@@ -271,6 +271,7 @@ nav:
       - Insta-Booster: insta-booster.md
   - AI 創作資源:
       - topics/ai-creative.md
+      - Agent Sprite Forge（2D 遊戲素材 skill）: agent-sprite-forge.md
       - AI 圖像 Prompt Gallery 生態: ai-image-prompt-galleries.md
       - Awesome Design Systems: awesome-design-systems.md
       - Editkin（AI 原生本機影片剪輯器）: editkin.md
