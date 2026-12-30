@@ -3,9 +3,9 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">290</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">291</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
-  <div class="stat"><div class="stat-num">2026-12-29</div><div class="stat-label">最近更新</div></div>
+  <div class="stat"><div class="stat-num">2026-12-30</div><div class="stat-label">最近更新</div></div>
 </div>
 
 ## 分類導覽
@@ -16,7 +16,7 @@
 
     ---
 
-    31 篇筆記
+    32 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/agent-frameworks.md)
 
@@ -117,6 +117,14 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-layers-triple-outline:{{ .lg .middle }} **WBD 企業 Agent 平台（AWS AgentCore + SAP 案例）**
+
+    ---
+
+    `2026-12-30` 華納兄弟探索（WBD）用 100 天在 AWS 上做出兩個修 SAP 財務錯誤的 agent，再把身分、記憶、稽核、guardrails 抽成共用 ADK，中間放一層唯讀的企業語意層。分層和「context 五層」很值得抄；但「之後只要幾天」沒有給任何實例或天數，語意層六個 namespace 只有採購做出來，發票 agent 四個半月只處理了 563 張
+
+    [:octicons-arrow-right-24: 閱讀筆記](wbd-agentic-framework-aws.md)
 
 -   :material-sword-cross:{{ .lg .middle }} **Agent Sprite Forge**
 
@@ -245,14 +253,6 @@
     `2026-12-09` 新加坡 Retis AI 的本機投研終端（配對交易、回測、模擬交易、MCP 給 AI 操作）資安審查：原始碼沒找到惡意指令，會裝登入自動啟動項、Mac 關掉 library validation、元件從 PyPI 裝套件但有 hash 鎖
 
     [:octicons-arrow-right-24: 閱讀筆記](retis-terminal.md)
-
--   :material-car-outline:{{ .lg .middle }} **Uber：每月評測 100 萬次 Agent Skill 呼叫**
-
-    ---
-
-    `2026-12-09` Uber 工程部落格：一年內從 1 個 skill 長到 5,300+、單月 100 萬次呼叫，他們怎麼管、怎麼評、怎麼省錢。重點是三層 marketplace、spec 先行、5/80/15 的 eval 組成、70~90% 通過率才健康、ablation 對照、讓 agent 自己回報 papercut，還有一堆真實的省錢數字（Code Mode、便宜模型 subagent、把 polling 移出主 session）
-
-    [:octicons-arrow-right-24: 閱讀筆記](uber-agent-skills-evals.md)
 
 </div>
 

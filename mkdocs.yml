@@ -114,6 +114,7 @@ nav:
       - SkillOpt: skillopt.md
       - Webwright: webwright.md
       - 多 Agent 辯論會: multi-agent-debate.md
+      - WBD 企業 Agent 平台（AWS AgentCore + SAP）: wbd-agentic-framework-aws.md
   - Coding Agent 工具:
       - topics/coding-agent-tools.md
       - abdixere-api: abdixere-api.md
