@@ -156,6 +156,7 @@ WBD 自建的東西，AWS 已經有對應的託管服務。文中沒有解釋為
 
 ## 相關筆記
 
+- [Orus：能在 production 活下來的 AI Agent](orus-agents-in-prod.md)（單一流程的細部做法，附對照表）
 - [Ramp AI Agents](ramp-ai-agents.md)
 - [LiteLLM](litellm.md)
 - [GraphRAG](graphrag.md)

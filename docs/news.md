@@ -8,6 +8,7 @@
 
 | 日期 | 類型 | 文章 |
 | --- | --- | --- |
+| 2026-12-30 | AI Agent 框架 | [Orus：能在 production 活下來的 AI Agent](orus-agents-in-prod.md) |
 | 2026-12-30 | AI Agent 框架 | [WBD 企業 Agent 平台（AWS AgentCore + SAP 案例）](wbd-agentic-framework-aws.md) |
 | 2026-12-29 | AI 創作資源 | [Agent Sprite Forge](agent-sprite-forge.md) |
 | 2026-12-29 | Agent Skills | [Agent Sprite Forge（2D 遊戲素材 Skill 組）](skill-agent-sprite-forge.md) |
@@ -306,6 +307,8 @@
 
 #### 12 月
 
+- `2026-12-30` [Orus：能在 production 活下來的 AI Agent](orus-agents-in-prod.md)  
+  法國保險新創 Orus 的 CTO 拆解一個真的在寄掛號信的 agent：LLM 只處理模糊輸入，能做什麼由程式決定，每個對外動作都過人審＋最後一道程式檢查。難得把難看的數字也公布（六週 659 次審核只有 60% 原封不動通過）；但每個結案平均還要升級人工 1.12 次，省了多少工時沒講
 - `2026-12-30` [WBD 企業 Agent 平台（AWS AgentCore + SAP 案例）](wbd-agentic-framework-aws.md)  
   華納兄弟探索（WBD）用 100 天在 AWS 上做出兩個修 SAP 財務錯誤的 agent，再把身分、記憶、稽核、guardrails 抽成共用 ADK，中間放一層唯讀的企業語意層。分層和「context 五層」很值得抄；但「之後只要幾天」沒有給任何實例或天數，語意層六個 namespace 只有採購做出來，發票 agent 四個半月只處理了 563 張
 - `2026-12-29` [Agent Sprite Forge](agent-sprite-forge.md)  
@@ -933,7 +936,7 @@
 
 ### AI Agent 框架
 
-[Agent GoFundMe](agent-gofundme.md)、[開源 AI Agent 框架比較](open-source-agent-frameworks.md)、[AgentBnB](agentbnb.md)、[Agenvoy](agenvoy.md)、[AstrBot](astrbot.md)、[Autoresearch](autoresearch.md)、[AutoGPT](autogpt.md)、[Bring Your Own Agent (BYOA Core)](bring-your-own-agent.md)、[Building Applications with AI Agents](building-applications-with-ai-agents.md)、[CrewAI](crewai.md)、[crewAI-examples](crewai-examples.md)、[Google Agent Development Kit (ADK)](google-adk.md)、[Harness²（google-research/harness2）](harness2.md)、[OpenAI Agents SDK](openai-agents-sdk.md)、[DeerFlow](deer-flow.md)、[LangBot](langbot.md)、[LangGraph Multi-Agent Research Assistant](langgraph-multi-agent.md)、[LangGraph Supervisor](langgraph-supervisor-py.md)、[LangGraph Swarm](langgraph-swarm-py.md)、[LangChain](langchain.md)、[LangGraph State API](langgraph-state-api.md)、[LobeHub](lobehub.md)、[MiroFish](mirofish.md)、[OpenClaw（龍蝦）](openclaw.md)、[Page Agent](page-agent.md)、[Paperclip](paperclip.md)、[Project Golem](project-golem.md)、[qm](qm.md)、[SkillOpt](skillopt.md)、[Webwright](webwright.md)、[多 Agent 辯論會系統](multi-agent-debate.md)、[WBD 企業 Agent 平台（AWS AgentCore + SAP 案例）](wbd-agentic-framework-aws.md)
+[Agent GoFundMe](agent-gofundme.md)、[開源 AI Agent 框架比較](open-source-agent-frameworks.md)、[AgentBnB](agentbnb.md)、[Agenvoy](agenvoy.md)、[AstrBot](astrbot.md)、[Autoresearch](autoresearch.md)、[AutoGPT](autogpt.md)、[Bring Your Own Agent (BYOA Core)](bring-your-own-agent.md)、[Building Applications with AI Agents](building-applications-with-ai-agents.md)、[CrewAI](crewai.md)、[crewAI-examples](crewai-examples.md)、[Google Agent Development Kit (ADK)](google-adk.md)、[Harness²（google-research/harness2）](harness2.md)、[OpenAI Agents SDK](openai-agents-sdk.md)、[DeerFlow](deer-flow.md)、[LangBot](langbot.md)、[LangGraph Multi-Agent Research Assistant](langgraph-multi-agent.md)、[LangGraph Supervisor](langgraph-supervisor-py.md)、[LangGraph Swarm](langgraph-swarm-py.md)、[LangChain](langchain.md)、[LangGraph State API](langgraph-state-api.md)、[LobeHub](lobehub.md)、[MiroFish](mirofish.md)、[OpenClaw（龍蝦）](openclaw.md)、[Orus：能在 production 活下來的 AI Agent](orus-agents-in-prod.md)、[Page Agent](page-agent.md)、[Paperclip](paperclip.md)、[Project Golem](project-golem.md)、[qm](qm.md)、[SkillOpt](skillopt.md)、[Webwright](webwright.md)、[多 Agent 辯論會系統](multi-agent-debate.md)、[WBD 企業 Agent 平台（AWS AgentCore + SAP 案例）](wbd-agentic-framework-aws.md)
 
 ### Coding Agent 工具
 

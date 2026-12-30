@@ -107,6 +107,7 @@ nav:
       - LobeHub: lobehub.md
       - MiroFish: mirofish.md
       - OpenClaw: openclaw.md
+      - Orus（production agent 實戰拆解）: orus-agents-in-prod.md
       - Page Agent: page-agent.md
       - Paperclip: paperclip.md
       - Project Golem: project-golem.md

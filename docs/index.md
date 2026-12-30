@@ -3,7 +3,7 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">291</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">292</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
   <div class="stat"><div class="stat-num">2026-12-30</div><div class="stat-label">最近更新</div></div>
 </div>
@@ -16,7 +16,7 @@
 
     ---
 
-    32 篇筆記
+    33 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/agent-frameworks.md)
 
@@ -117,6 +117,14 @@
 最近新增或整理完成的研究筆記。
 
 <div class="grid cards" markdown>
+
+-   :material-shield-half-full:{{ .lg .middle }} **Orus：能在 production 活下來的 AI Agent**
+
+    ---
+
+    `2026-12-30` 法國保險新創 Orus 的 CTO 拆解一個真的在寄掛號信的 agent：LLM 只處理模糊輸入，能做什麼由程式決定，每個對外動作都過人審＋最後一道程式檢查。難得把難看的數字也公布（六週 659 次審核只有 60% 原封不動通過）；但每個結案平均還要升級人工 1.12 次，省了多少工時沒講
+
+    [:octicons-arrow-right-24: 閱讀筆記](orus-agents-in-prod.md)
 
 -   :material-layers-triple-outline:{{ .lg .middle }} **WBD 企業 Agent 平台（AWS AgentCore + SAP 案例）**
 
@@ -245,14 +253,6 @@
     `2026-12-09` 摩根大通給交易員和業務分析師的 Python 入門課，14.5K stars、Apache-2.0：10 本 notebook 從 Jupyter 基礎一路到用 Monte Carlo 算 straddle、拿 Alpha Vantage 財報算 Altman Z'' 信用評等。2026-08 剛翻新到 Python 3.11，但 lockfile 漏了 lxml、missingno，perspective 5.x 也拿掉了 psp，好幾本照著跑會壞
 
     [:octicons-arrow-right-24: 閱讀筆記](jpmorgan-python-training.md)
-
--   :material-chart-line:{{ .lg .middle }} **Retis Terminal 公開測試版（資安審查）**
-
-    ---
-
-    `2026-12-09` 新加坡 Retis AI 的本機投研終端（配對交易、回測、模擬交易、MCP 給 AI 操作）資安審查：原始碼沒找到惡意指令，會裝登入自動啟動項、Mac 關掉 library validation、元件從 PyPI 裝套件但有 hash 鎖
-
-    [:octicons-arrow-right-24: 閱讀筆記](retis-terminal.md)
 
 </div>
 
