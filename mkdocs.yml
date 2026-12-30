@@ -330,6 +330,7 @@ nav:
       - Copilot runtime 搬到 Rust（GitHub 實戰）: copilot-runtime-rust-port.md
   - 開發工具:
       - topics/dev-tools.md
+      - GitHub Projects（內建專案管理）: github-projects.md
       - MCP Toolbox for Databases: mcp-toolbox.md
       - Mole: mole.md
       - Optuna: optuna.md

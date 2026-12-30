@@ -3,7 +3,7 @@
 研究與整理感興趣的技術專案、架構模式與工具鏈。
 
 <div class="stats-bar">
-  <div class="stat"><div class="stat-num">292</div><div class="stat-label">研究筆記</div></div>
+  <div class="stat"><div class="stat-num">293</div><div class="stat-label">研究筆記</div></div>
   <div class="stat"><div class="stat-num">12</div><div class="stat-label">主題分類</div></div>
   <div class="stat"><div class="stat-num">2026-12-30</div><div class="stat-label">最近更新</div></div>
 </div>
@@ -80,7 +80,7 @@
 
     ---
 
-    14 篇筆記
+    15 篇筆記
 
     [:octicons-arrow-right-24: 前往](topics/dev-tools.md)
 
@@ -133,6 +133,14 @@
     `2026-12-30` 華納兄弟探索（WBD）用 100 天在 AWS 上做出兩個修 SAP 財務錯誤的 agent，再把身分、記憶、稽核、guardrails 抽成共用 ADK，中間放一層唯讀的企業語意層。分層和「context 五層」很值得抄；但「之後只要幾天」沒有給任何實例或天數，語意層六個 namespace 只有採購做出來，發票 agent 四個半月只處理了 563 張
 
     [:octicons-arrow-right-24: 閱讀筆記](wbd-agentic-framework-aws.md)
+
+-   :material-view-dashboard-outline:{{ .lg .middle }} **GitHub Projects**
+
+    ---
+
+    `2026-12-30` GitHub 內建的專案管理：把多個 repo 的 issue 和 PR 拉進同一張表，可切成表格、看板、時程圖，免費版就能用。2026 年底 GitHub 又推出 issue status 和 repo 看板（預覽中），所以只有一個 repo 時多半不用開 Project，跨 repo、要排時程或看圖表才需要
+
+    [:octicons-arrow-right-24: 閱讀筆記](github-projects.md)
 
 -   :material-sword-cross:{{ .lg .middle }} **Agent Sprite Forge**
 
@@ -245,14 +253,6 @@
     `2026-12-09` Mixergy 訪談 GenAIPI 創辦人 Jon Cheney：用「兼職 AI 長」月費 1.5~2 萬美元包企業導入 AI，自稱一年多做到 450 萬美元 ARR；營收全是本人口述、沒有第三方佐證
 
     [:octicons-arrow-right-24: 閱讀筆記](mixergy-ai-implementation-4-5m.md)
-
--   :material-language-python:{{ .lg .middle }} **J.P. Morgan Python Training**
-
-    ---
-
-    `2026-12-09` 摩根大通給交易員和業務分析師的 Python 入門課，14.5K stars、Apache-2.0：10 本 notebook 從 Jupyter 基礎一路到用 Monte Carlo 算 straddle、拿 Alpha Vantage 財報算 Altman Z'' 信用評等。2026-08 剛翻新到 Python 3.11，但 lockfile 漏了 lxml、missingno，perspective 5.x 也拿掉了 psp，好幾本照著跑會壞
-
-    [:octicons-arrow-right-24: 閱讀筆記](jpmorgan-python-training.md)
 
 </div>
 

@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | 2026-12-30 | AI Agent 框架 | [Orus：能在 production 活下來的 AI Agent](orus-agents-in-prod.md) |
 | 2026-12-30 | AI Agent 框架 | [WBD 企業 Agent 平台（AWS AgentCore + SAP 案例）](wbd-agentic-framework-aws.md) |
+| 2026-12-30 | 開發工具 | [GitHub Projects](github-projects.md) |
 | 2026-12-29 | AI 創作資源 | [Agent Sprite Forge](agent-sprite-forge.md) |
 | 2026-12-29 | Agent Skills | [Agent Sprite Forge（2D 遊戲素材 Skill 組）](skill-agent-sprite-forge.md) |
 | 2026-12-22 | Coding Agent 工具 | [ego lite](ego-lite.md) |
@@ -311,6 +312,8 @@
   法國保險新創 Orus 的 CTO 拆解一個真的在寄掛號信的 agent：LLM 只處理模糊輸入，能做什麼由程式決定，每個對外動作都過人審＋最後一道程式檢查。難得把難看的數字也公布（六週 659 次審核只有 60% 原封不動通過）；但每個結案平均還要升級人工 1.12 次，省了多少工時沒講
 - `2026-12-30` [WBD 企業 Agent 平台（AWS AgentCore + SAP 案例）](wbd-agentic-framework-aws.md)  
   華納兄弟探索（WBD）用 100 天在 AWS 上做出兩個修 SAP 財務錯誤的 agent，再把身分、記憶、稽核、guardrails 抽成共用 ADK，中間放一層唯讀的企業語意層。分層和「context 五層」很值得抄；但「之後只要幾天」沒有給任何實例或天數，語意層六個 namespace 只有採購做出來，發票 agent 四個半月只處理了 563 張
+- `2026-12-30` [GitHub Projects](github-projects.md)  
+  GitHub 內建的專案管理：把多個 repo 的 issue 和 PR 拉進同一張表，可切成表格、看板、時程圖，免費版就能用。2026 年底 GitHub 又推出 issue status 和 repo 看板（預覽中），所以只有一個 repo 時多半不用開 Project，跨 repo、要排時程或看圖表才需要
 - `2026-12-29` [Agent Sprite Forge](agent-sprite-forge.md)  
   11K stars 的 2D 遊戲素材 skill 組：一句話做出角色、動作、地圖，甚至瀏覽器能玩的小遊戲。圖交給 Codex／Grok／Antigravity 或 API 畫，去背、對齊像素格、鎖色盤、抓滑步這些用確定性的 Python 處理。Claude Code 只能當導演，要另外配一個會畫圖的；環境裡有 API key 就會直接花錢不再問，預設也沒有上限
 - `2026-12-29` [Agent Sprite Forge（2D 遊戲素材 Skill 組）](skill-agent-sprite-forge.md)  
@@ -968,7 +971,7 @@
 
 ### 開發工具
 
-[MCP Toolbox for Databases](mcp-toolbox.md)、[Mole](mole.md)、[Optuna — Python 超參數優化天花板，正邁向 Prompt Optimization 時代](optuna.md)、[CLI-Anything](cli-anything.md)、[LINE Rich Menus Manager](line-richmenus-manager.md)、[LiteLLM](litellm.md)、[Pretext](pretext.md)、[Microsoft PowerToys](powertoys.md)、[GraphRAG](graphrag.md)、[RAG-Anything](rag-anything.md)、[Scrapling](scrapling.md)、[TestPilot.AI](testpilot-ai.md)、[VirtEngine](virtengine.md)、[WebToApp](web-to-app.md)
+[GitHub Projects](github-projects.md)、[MCP Toolbox for Databases](mcp-toolbox.md)、[Mole](mole.md)、[Optuna — Python 超參數優化天花板，正邁向 Prompt Optimization 時代](optuna.md)、[CLI-Anything](cli-anything.md)、[LINE Rich Menus Manager](line-richmenus-manager.md)、[LiteLLM](litellm.md)、[Pretext](pretext.md)、[Microsoft PowerToys](powertoys.md)、[GraphRAG](graphrag.md)、[RAG-Anything](rag-anything.md)、[Scrapling](scrapling.md)、[TestPilot.AI](testpilot-ai.md)、[VirtEngine](virtengine.md)、[WebToApp](web-to-app.md)
 
 ### Agent Skills
 

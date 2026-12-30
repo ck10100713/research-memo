@@ -1,9 +1,10 @@
 # 開發工具
 
-本分類收錄 14 篇研究筆記。
+本分類收錄 15 篇研究筆記。
 
 | 日期 | 筆記 | 摘要 |
 | --- | --- | --- |
+| 2026-12-30 | [GitHub Projects](../github-projects.md) | GitHub 內建的專案管理：把多個 repo 的 issue 和 PR 拉進同一張表，可切成表格、看板、時程圖，免費版就能用。2026 年底 GitHub 又推出 issue status 和 repo 看板（預覽中），所以只有一個 repo 時多半不用開 Project，跨 repo、要排時程或看圖表才需要 |
 | 2026-07-21 | [GraphRAG](../graphrag.md) | 微軟研究院的 graph-based RAG — 用 LLM 把文件抽成知識圖譜 + 社群摘要，回答向量 RAG 答不了的『全局性』問題 |
 | 2026-06-12 | [LINE Rich Menus Manager](../line-richmenus-manager.md) | 用滑鼠拖拉就能建/管 LINE Rich Menu 的本機 GUI 工具（Angular + Express，npm 一鍵啟動） |
 | 2026-06-05 | [Microsoft PowerToys](../powertoys.md) | 微軟官方開源的 Windows 強化工具集：30+ 個生產力小工具，從 FancyZones 到 AI 剪貼簿 |
